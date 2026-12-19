@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.bpstrat.com.br/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.bpstrat.com.br/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-19T17:11:54-03:00</updated><id>https://www.bpstrat.com.br/feed.xml</id><title type="html">BP STRAT — Advisory em Software e IA</title><subtitle>Advisory para lideranças que decidem como construir, publicar e operar software e onde usar agentes de IA.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">BP STRAT publica skill aberta para governança de versões em ambientes GitOps</title><link href="https://www.bpstrat.com.br/post/bp-strat-publica-skill-gitops-service-versioning/" rel="alternate" type="text/html" title="BP STRAT publica skill aberta para governança de versões em ambientes GitOps" /><published>2026-07-09T00:00:00-03:00</published><updated>2026-07-09T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/bp-strat-publica-skill-gitops-service-versioning</id><content type="html" xml:base="https://www.bpstrat.com.br/post/bp-strat-publica-skill-gitops-service-versioning/"><![CDATA[<p><strong>Press release — 9 de julho de 2026.</strong></p>
+
+<p>A BP STRAT publicou uma nova skill aberta para apoiar equipes técnicas na governança de versões de serviços em ambientes GitOps. A skill, chamada <strong>GitOps Service Versioning</strong>, orienta agentes de IA a auditar tags de imagens, identificar drift entre configuração local e upstream, revisar registros vivos de versões e manter documentação técnica alinhada com a implementação real.</p>
+
+<p>O repositório está disponível em <a href="https://github.com/bp-strat/skills">github.com/bp-strat/skills</a>.</p>
+
+<p>Ambientes modernos de tecnologia combinam múltiplos modelos de execução: containers Docker, jobs Nomad, serviços em LXC, manifestos declarativos, playbooks Ansible e bancos compartilhados. Conforme essa malha cresce, uma pergunta simples fica difícil de responder com confiança: <strong>qual versão está realmente rodando em produção?</strong></p>
+
+<p>A skill GitOps Service Versioning organiza esse problema em quatro camadas:</p>
+
+<ul>
+  <li>estado desejado versionado em Git;</li>
+  <li>motor de auditoria para extrair e comparar versões;</li>
+  <li>registro vivo com versões locais, versões upstream e status de drift;</li>
+  <li>documentação pública e operacional refletindo a realidade.</li>
+</ul>
+
+<p>O objetivo é reduzir o uso de tags móveis como <code class="language-plaintext highlighter-rouge">latest</code>, <code class="language-plaintext highlighter-rouge">main</code> e <code class="language-plaintext highlighter-rouge">stable</code>, melhorar a rastreabilidade de imagens em serviços multi-container e evitar falsos positivos como marcar um serviço como atualizado quando a versão upstream não pode ser descoberta.</p>
+
+<blockquote>
+  <p>“Governança de versões não precisa começar com uma plataforma complexa. Ela pode começar com uma regra simples: o repositório precisa dizer a verdade sobre o que roda, o que deveria rodar e onde existe drift”, afirma Gilmar Pupo, fundador da BP STRAT.</p>
+</blockquote>
+
+<p>A publicação da skill também reforça uma diretriz importante para o uso profissional de agentes de IA: o conhecimento operacional deve ser transformado em instruções reutilizáveis, auditáveis e versionadas. Em vez de depender apenas da memória do time ou de prompts soltos, a skill captura critérios objetivos para avaliar maturidade técnica em repositórios GitOps.</p>
+
+<p>Uma discussão mais ampla desse formato está em <a href="https://www.gpupo.com/posts/ai-skills-como-capacidades-configuradas/">AI Skills são fluxos reutilizáveis, não agentes</a>, que separa contexto, ferramentas, limites e critérios de conclusão.</p>
+
+<p>Entre os critérios cobertos pela skill estão:</p>
+
+<ul>
+  <li>proibição ou justificativa explícita para tags móveis em produção;</li>
+  <li>cobertura completa de imagens em serviços com múltiplas tarefas;</li>
+  <li>diferenciação entre versão desejada no Git e versão observada em runtime;</li>
+  <li>status específico para upstream desconhecido;</li>
+  <li>revisão de dependências de bancos, caches e filas;</li>
+  <li>alinhamento entre whitepapers, runbooks e código.</li>
+</ul>
+
+<p>A BP STRAT pretende evoluir o repositório de skills como uma base aberta de práticas para agentes de IA aplicados a engenharia, operação e governança técnica.</p>
+
+<p>Repositório: <a href="https://github.com/bp-strat/skills">https://github.com/bp-strat/skills</a></p>]]></content><author><name>Gilmar Pupo</name></author><category term="Notícias" /><category term="Engenharia" /><category term="Inteligência Artificial" /><summary type="html"><![CDATA[BP STRAT publica uma skill aberta para apoiar agentes de IA na auditoria de tags, drift upstream e registros vivos de versões de serviços.]]></summary></entry><entry><title type="html">BP STRAT impulsiona 180 startups do Nordeste em programa de aceleração do SEBRAE, em parceria com a MOA Ventures</title><link href="https://www.bpstrat.com.br/post/bp-strat-impulsiona-180-startups-do-nordeste-em-programa-de-acelera%C3%A7%C3%A3o-do-sebrae-em-parceria-com-a/" rel="alternate" type="text/html" title="BP STRAT impulsiona 180 startups do Nordeste em programa de aceleração do SEBRAE, em parceria com a MOA Ventures" /><published>2025-06-28T00:00:00-03:00</published><updated>2025-06-28T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/bp-strat-impulsiona-180-startups-do-nordeste-em-programa-de-acelera%C3%A7%C3%A3o-do-sebrae-em-parceria-com-a</id><content type="html" xml:base="https://www.bpstrat.com.br/post/bp-strat-impulsiona-180-startups-do-nordeste-em-programa-de-acelera%C3%A7%C3%A3o-do-sebrae-em-parceria-com-a/"><![CDATA[<p>Temos o prazer de anunciar uma importante iniciativa: um ciclo de mentorias individuais focado na estruturação de produtos para 180 startups dos estados de Alagoas, Maranhão e Pernambuco.</p>
+
+<p><img src="/assets/9824159a2bb2f6fcb351c3234a41b85c_MD5.jpg" alt="Imagem de divulgação da iniciativa da BP STRAT com 180 startups do Nordeste" class="rounded" /></p>
+
+<p>Sabemos que startups frequentemente enfrentam desafios como:</p>
+
+<p>•⁠ ⁠Definição da proposta de valor</p>
+
+<p>•⁠ ⁠Estruturação do produto</p>
+
+<p>•⁠ ⁠Identificação de personas</p>
+
+<p>•⁠ ⁠Comunicação de diferenciais competitivos</p>
+
+<p>Nossa proposta é oferecer orientação prática e estratégica por meio de sessões individuais, onde no final de cada mentoria, as startups receberão:</p>
+
+<p>•⁠ ⁠Um roteiro estruturado com recomendações práticas.</p>
+
+<p>•⁠ ⁠O e-book exclusivo da BP STRAT “Do MVP ao Produto: Escalável Ferramentas para Crescimento Estruturado”.</p>
+
+<p>•⁠ ⁠O registro técnico do atendimento para acompanhamento pelo Sebrae e MOA Ventures.</p>
+
+<p>Este projeto reforça nosso compromisso com o amadurecimento do ecossistema de startups no Brasil e faz parte da estratégia de expansão da BP STRAT para fortalecer nossa presença nacional.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Notícias" /><summary type="html"><![CDATA[BP STRAT participa de programa de aceleração com mentorias para 180 startups do Nordeste em parceria com Sebrae e MOA Ventures.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.bpstrat.com.br/assets/9824159a2bb2f6fcb351c3234a41b85c_MD5.jpg" /><media:content medium="image" url="https://www.bpstrat.com.br/assets/9824159a2bb2f6fcb351c3234a41b85c_MD5.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Quando um Procedimento Operacional Padrão Ajuda uma Equipe de Tecnologia</title><link href="https://www.bpstrat.com.br/post/o-que-%C3%A9-um-procedimento-operacional-padr%C3%A3o-pop-e-por-que-consider%C3%A1-los-em-projetos-de-tecnologia/" rel="alternate" type="text/html" title="Quando um Procedimento Operacional Padrão Ajuda uma Equipe de Tecnologia" /><published>2025-06-12T00:00:00-03:00</published><updated>2025-06-12T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/o-que-%C3%A9-um-procedimento-operacional-padr%C3%A3o-pop-e-por-que-consider%C3%A1-los-em-projetos-de-tecnologia</id><content type="html" xml:base="https://www.bpstrat.com.br/post/o-que-%C3%A9-um-procedimento-operacional-padr%C3%A3o-pop-e-por-que-consider%C3%A1-los-em-projetos-de-tecnologia/"><![CDATA[<p>Um Procedimento Operacional Padrão, ou POP, registra como executar uma atividade recorrente dentro de condições conhecidas. Ele pode reduzir dependência de memória, tornar responsabilidades visíveis e ajudar na resposta a situações críticas.</p>
+
+<p>Também pode ficar desatualizado, esconder exceções ou criar uma sensação de controle que a operação real não confirma. A decisão de documentar precisa começar pelo risco e pela repetição da atividade, não pela quantidade de páginas que a organização deseja produzir.</p>
+
+<p><img src="/assets/fc16a0196e453d2fda3ec0dd6da6cb4c_MD5.jpg" alt="Ilustração sobre procedimentos operacionais padrão em projetos de tecnologia" /></p>
+
+<h2 id="o-que-um-pop-deve-responder">O que um POP deve responder</h2>
+
+<p>Para uma tarefa delimitada, o documento deveria tornar explícitos:</p>
+
+<ul>
+  <li>objetivo e condição de início</li>
+  <li>responsável pela execução</li>
+  <li>sistemas, acessos ou materiais necessários</li>
+  <li>passos e verificações relevantes</li>
+  <li>exceções conhecidas</li>
+  <li>condição de conclusão</li>
+  <li>forma de escalonamento quando algo falha</li>
+  <li>responsável pela revisão do próprio procedimento</li>
+</ul>
+
+<p>O nível de detalhe depende do contexto. Um checklist pode ser suficiente para uma tarefa simples; uma recuperação de produção pode exigir comandos validados, critérios de interrupção, comunicação e procedimento de rollback.</p>
+
+<h2 id="quando-considerar-um-procedimento">Quando considerar um procedimento</h2>
+
+<p>POPs tendem a ser mais úteis quando:</p>
+
+<ul>
+  <li>uma falha tem impacto operacional relevante</li>
+  <li>a tarefa acontece com frequência suficiente para justificar manutenção</li>
+  <li>conhecimento está concentrado em poucas pessoas</li>
+  <li>existe uma sequência que precisa ser verificada</li>
+  <li>onboarding ou passagem de responsabilidade gera erros recorrentes</li>
+  <li>auditoria ou regulação exige evidência da execução</li>
+</ul>
+
+<p>Eles podem não compensar em protótipos descartáveis, atividades raras sem procedimento estável ou trabalhos exploratórios nos quais as exceções ainda são maiores que o fluxo conhecido.</p>
+
+<h2 id="como-começar">Como começar</h2>
+
+<ol>
+  <li>Escolha uma atividade recorrente ligada a um risco ou custo observado.</li>
+  <li>Acompanhe uma execução real antes de escrever a versão inicial.</li>
+  <li>Registre apenas passos, decisões, exceções e evidências necessários.</li>
+  <li>Peça a outra pessoa para executar ou simular o procedimento.</li>
+  <li>Observe dúvidas, desvios, erros e informação ausente.</li>
+  <li>Defina quem revisará o documento e o evento que dispara a revisão.</li>
+</ol>
+
+<p>Uma revisão apenas “a cada seis meses” pode ser insuficiente ou excessiva. Mudanças no sistema, incidentes, novas exceções e alterações de responsabilidade são sinais mais úteis para atualizar o conteúdo.</p>
+
+<h2 id="documento-automação-ou-ambos">Documento, automação ou ambos</h2>
+
+<p>Parte de um procedimento pode ser transformada em código:</p>
+
+<ul>
+  <li>scripts podem verificar pré-requisitos</li>
+  <li>pipelines podem impedir uma mudança sem validações mínimas</li>
+  <li>ChatOps pode registrar quem iniciou uma operação e seu resultado</li>
+  <li>agentes podem reunir contexto ou preparar passos para revisão</li>
+</ul>
+
+<p>Automação não elimina a necessidade de limites. Um comando de rollback, por exemplo, ainda precisa de permissões, observabilidade, condições de uso e uma forma de tratar falhas durante sua própria execução.</p>
+
+<p>O procedimento pode orientar a automação, mas o comportamento real do sistema e os registros de execução continuam sendo evidências necessárias.</p>
+
+<h2 id="como-avaliar-se-ajudou">Como avaliar se ajudou</h2>
+
+<p>Antes e depois da adoção, eu observaria:</p>
+
+<ul>
+  <li>erros e incidentes associados à atividade</li>
+  <li>tempo até uma pessoa nova executá-la com segurança</li>
+  <li>quantidade de dúvidas ou escalonamentos</li>
+  <li>tempo de execução e recuperação</li>
+  <li>exceções não cobertas</li>
+  <li>esforço necessário para manter o procedimento atualizado</li>
+</ul>
+
+<p>Se o documento não for consultado, não representar a prática ou custar mais para manter do que o problema que pretende reduzir, ele precisa ser simplificado, automatizado ou removido.</p>
+
+<h2 id="pop-processo-e-especificação">POP, processo e especificação</h2>
+
+<p>Um processo descreve um fluxo mais amplo. O POP orienta uma atividade dentro dele. Uma instrução de trabalho pode detalhar uma ferramenta ou etapa técnica. Em projetos com agentes, <a href="https://www.gpupo.com/artigos/spec-artefato-duravel-projetos-agentes/">a especificação também funciona como artefato durável</a>, registrando intenção, limites e critérios de aceitação entre sessões.</p>
+
+<p>Esses artefatos não precisam existir para toda atividade. Eles são úteis quando tornam execução, decisão ou responsabilidade mais verificáveis.</p>
+
+<p>Essa mesma lógica aparece na <a href="/servicos/governanca-tecnica-continua.html">Governança Técnica Contínua</a>: manter apenas o contexto que ajuda a reconhecer riscos, decidir e acompanhar o que muda.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Produtividade" /><summary type="html"><![CDATA[Como decidir quais atividades precisam de um procedimento, mantê-lo verificável e avaliar se a padronização reduz risco ou apenas cria documentação.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.bpstrat.com.br/assets/fc16a0196e453d2fda3ec0dd6da6cb4c_MD5.jpg" /><media:content medium="image" url="https://www.bpstrat.com.br/assets/fc16a0196e453d2fda3ec0dd6da6cb4c_MD5.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Quando a Qualidade Melhora a Velocidade de Entrega</title><link href="https://www.bpstrat.com.br/post/a-qualidade-como-acelerador/" rel="alternate" type="text/html" title="Quando a Qualidade Melhora a Velocidade de Entrega" /><published>2025-06-11T00:00:00-03:00</published><updated>2025-06-11T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/a-qualidade-como-acelerador</id><content type="html" xml:base="https://www.bpstrat.com.br/post/a-qualidade-como-acelerador/"><![CDATA[<p>Qualidade e velocidade não são necessariamente objetivos opostos. Defeitos, retrabalho e dificuldade para modificar o sistema podem atrasar entregas; por outro lado, testes, refatoração e coordenação também exigem tempo e manutenção.</p>
+
+<p>A questão relevante não é se toda prática de qualidade acelera o desenvolvimento, mas em quais condições o benefício supera seu custo. Essa resposta depende do risco do sistema, da frequência das mudanças, do custo das falhas e da forma como a prática é implementada.</p>
+
+<p>Este artigo examina quatro intervenções — testes automatizados e TDD, código fácil de modificar, coordenação em tempo real e tratamento de gargalos. Para cada uma, é necessário comparar benefícios, custos e resultados observados no fluxo de entrega.</p>
+
+<h2 id="práticas-a-avaliar">Práticas a avaliar</h2>
+
+<h3 id="testes-automatizados-e-tdd">Testes Automatizados e TDD</h3>
+
+<p>Testes automatizados podem reduzir o risco de regressões e tornar alterações mais verificáveis. O resultado depende da qualidade dos testes, do tipo de sistema e do custo de manter a suíte.</p>
+
+<p>Em <a href="https://research.ibm.com/publications/realizing-quality-improvement-through-test-driven-development-results-and-experiences-of-four-industrial-teams">quatro estudos de caso industriais</a>, três equipes da Microsoft e uma da IBM que adotaram TDD apresentaram densidade de defeitos antes da entrega entre 40% e 90% menor que a de projetos comparáveis. As mesmas equipes relataram um aumento inicial de 15% a 35% no tempo de desenvolvimento.</p>
+
+<p>Esse resultado não demonstra que TDD produzirá a mesma redução em qualquer contexto. Eu avaliaria a prática comparando:</p>
+
+<ul>
+  <li>defeitos encontrados antes e depois da entrega;</li>
+  <li>tempo gasto na implementação e manutenção dos testes;</li>
+  <li>duração do ciclo de mudança;</li>
+  <li>regressões detectadas pela suíte;</li>
+  <li>custo de corrigir defeitos que chegaram à produção.</li>
+</ul>
+
+<p>TDD faz mais sentido quando o custo adicional no início é compensado pela redução de regressões e pela capacidade de alterar o sistema com segurança. Quando os testes são frágeis ou reproduzem detalhes de implementação, a manutenção da suíte pode consumir parte desse benefício.</p>
+
+<h3 id="código-fácil-de-modificar">Código Fácil de Modificar</h3>
+
+<p>“Código limpo” é uma expressão ampla. Para este argumento, o critério mais útil é quanto tempo e risco uma mudança exige.</p>
+
+<p>Uma área do sistema tende a ser mais fácil de modificar quando:</p>
+
+<ul>
+  <li>sua responsabilidade está clara;</li>
+  <li>as dependências relevantes podem ser identificadas;</li>
+  <li>o comportamento pode ser verificado por testes;</li>
+  <li>uma alteração permanece concentrada em poucos componentes;</li>
+  <li>falhas podem ser detectadas antes da produção.</li>
+</ul>
+
+<p>Não há base no material disponível para afirmar que essas características tornam toda alteração sete vezes mais rápida. Eu avaliaria o efeito observando:</p>
+
+<ul>
+  <li>tempo entre o início e a conclusão de mudanças comparáveis;</li>
+  <li>duração da revisão;</li>
+  <li>quantidade de componentes alterados;</li>
+  <li>regressões associadas à mudança;</li>
+  <li>retrabalho depois da entrega.</li>
+</ul>
+
+<p>Refatorar também tem custo. Eu priorizaria áreas modificadas com frequência, responsáveis por incidentes ou que concentram atrasos recorrentes. Em componentes estáveis e pouco alterados, uma refatoração ampla pode não compensar o investimento.</p>
+
+<h3 id="coordenação-em-tempo-real-quando-testar-mob-programming">Coordenação em Tempo Real: Quando Testar Mob Programming</h3>
+
+<p>Mob Programming reúne várias pessoas para trabalhar simultaneamente no mesmo item. Essa configuração pode reduzir esperas por revisão, compartilhar contexto e antecipar discussões que ocorreriam depois da implementação.</p>
+
+<p>Os <a href="https://agilealliance.org/resources/experience-reports/growing-the-mob/">relatos da Hunter Industries</a> ajudam a entender como a prática foi adotada, mas não sustentam um ganho universal de três vezes na produtividade. O resultado depende do tipo de trabalho, da experiência da equipe e da forma como produtividade é medida.</p>
+
+<p>Eu consideraria um experimento com prazo definido quando:</p>
+
+<ul>
+  <li>o problema exige conhecimento de várias especialidades;</li>
+  <li>decisões tardias teriam alto custo;</li>
+  <li>revisões e transferências de contexto estão atrasando o fluxo;</li>
+  <li>a equipe precisa distribuir conhecimento sobre uma área crítica.</li>
+</ul>
+
+<p>Durante o experimento, compararia:</p>
+
+<ul>
+  <li>tempo decorrido até a entrega;</li>
+  <li>total de horas das pessoas envolvidas;</li>
+  <li>tempo de espera por revisão ou decisão;</li>
+  <li>defeitos e retrabalho depois da entrega;</li>
+  <li>quantidade de pessoas capazes de manter a solução.</li>
+</ul>
+
+<p>Uma redução no tempo de calendário não significa necessariamente aumento de produtividade, porque várias pessoas trabalharam juntas. Para decidir se a prática compensa, eu observaria o resultado entregue, o esforço total e o conhecimento distribuído.</p>
+
+<p>Em tarefas rotineiras e independentes, manter toda a equipe no mesmo item pode custar mais do que os problemas de coordenação que se pretende resolver.</p>
+
+<h3 id="gargalos-e-qualidade-como-avaliar-o-efeito">Gargalos e qualidade: como avaliar o efeito</h3>
+
+<p>Defeitos, retrabalho, dependências e filas de validação podem consumir capacidade. Antes de intervir, identifique qual etapa limita o fluxo e estabeleça uma linha de base com:</p>
+
+<ul>
+  <li>tempo de espera e tempo de execução em cada etapa;</li>
+  <li>duração total do ciclo;</li>
+  <li>defeitos e retrabalho;</li>
+  <li>frequência de falhas depois da entrega;</li>
+  <li>tempo necessário para recuperar o serviço.</li>
+</ul>
+
+<p>Uma leitura complementar de <a href="https://www.gpupo.com/artigos/dora-e-spaceh-+eficacia-+maturidade-no-desenvolvimento-de-software/">DORA e SPACE</a> ajuda a separar indicadores de entrega, estabilidade e experiência da equipe sem consolidá-los em uma nota única.</p>
+
+<p>Reduzir uma fila não garante melhora no sistema inteiro. O gargalo pode migrar para outra etapa, e uma otimização local pode aumentar defeitos ou carga operacional. Compare os indicadores antes e depois da mudança durante um período definido.</p>
+
+<p>Práticas de qualidade também têm custo. Testes, refatoração e coordenação adicional compensam quando reduzem falhas e retrabalho em valor superior ao esforço de adoção e manutenção. O efeito depende da frequência das mudanças, do risco do componente e da qualidade da implementação.</p>
+
+<p>Portanto, velocidade e qualidade não formam uma equação universal. Para áreas alteradas com frequência ou associadas a incidentes relevantes, investir em qualidade pode melhorar a capacidade de entrega ao longo do tempo. Em áreas estáveis e de baixo risco, o mesmo investimento pode ter retorno menor.</p>
+
+<p>A evidência apresentada neste artigo sustenta a realização de experimentos com métricas explícitas, não a garantia de que toda prática de qualidade acelerará qualquer equipe.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Produtividade" /><summary type="html"><![CDATA[Como avaliar se testes, código modificável e coordenação reduzem defeitos, retrabalho e tempo de entrega.]]></summary></entry><entry><title type="html">O que uma Pesquisa Patrocinada Sugere sobre IA e Produtividade</title><link href="https://www.bpstrat.com.br/post/adeus-%C3%A0-frustra%C3%A7%C3%A3o-como-a-intelig%C3%AAncia-artificial-est%C3%A1-revolucionando-a-produtividade-no-trabalho/" rel="alternate" type="text/html" title="O que uma Pesquisa Patrocinada Sugere sobre IA e Produtividade" /><published>2025-06-11T00:00:00-03:00</published><updated>2025-06-11T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/adeus-%C3%A0-frustra%C3%A7%C3%A3o-como-a-intelig%C3%AAncia-artificial-est%C3%A1-revolucionando-a-produtividade-no-trabalho</id><content type="html" xml:base="https://www.bpstrat.com.br/post/adeus-%C3%A0-frustra%C3%A7%C3%A3o-como-a-intelig%C3%AAncia-artificial-est%C3%A1-revolucionando-a-produtividade-no-trabalho/"><![CDATA[<p>Uma pesquisa da Atlassian relaciona diferentes formas de uso de IA a estimativas de tempo economizado e a mudanças declaradas na rotina de trabalhadores do conhecimento. Esses dados podem orientar hipóteses, mas não demonstram que a ferramenta causou aumento de produtividade.</p>
+
+<p><img src="/assets/f5a0d67abea260ea487fbb091e75b113_MD5.jpg" alt="Ilustração sobre IA colaborativa e produtividade no trabalho" /></p>
+
+<p>Este texto parte do <a href="https://www.atlassian.com/blog/productivity/ai-collaboration-report"><em>AI Collaboration Report</em></a>, uma pesquisa produzida pelo Teamwork Lab da Atlassian com aproximadamente cinco mil trabalhadores do conhecimento na Austrália, nos Estados Unidos, na Índia, na Alemanha e na França. Os resultados também foram apresentados em <a href="https://hbr.org/sponsored/2025/04/ai-can-help-knowledge-workers-fix-these-five-frustrations">conteúdo patrocinado pela Atlassian</a> publicado no site da Harvard Business Review.</p>
+
+<p>Como a pesquisa foi produzida por um fornecedor de ferramentas de colaboração e utiliza estimativas dos participantes, eu trataria seus números como percepções declaradas e associações entre grupos. Eles não demonstram que o uso de IA causou os resultados observados.</p>
+
+<h4 id="1-rascunhos-iniciais">1. Rascunhos iniciais</h4>
+
+<p>Um modelo pode gerar uma primeira versão de um relatório, uma lista de alternativas ou uma estrutura para discussão. Isso reduz o tempo até o primeiro rascunho em alguns fluxos, mas também pode introduzir afirmações sem fonte e exigir edição extensa. O teste precisa comparar tempo até uma versão utilizável, quantidade de revisão e erros encontrados.</p>
+
+<h4 id="2-tarefas-repetitivas">2. Tarefas repetitivas</h4>
+
+<p>Agendamento, classificação e coleta de dados são candidatos à automação quando as entradas e exceções podem ser delimitadas. O ganho depende da integração com os sistemas existentes e do custo das correções. A pesquisa citada não sustenta afirmar que essas automações reduzem esgotamento ou aumentam satisfação; esses efeitos precisariam de medição específica.</p>
+
+<h4 id="3-estimativas-de-tempo-economizado">3. Estimativas de tempo economizado</h4>
+
+<p>Na pesquisa da Atlassian, participantes classificados no nível mais alto de colaboração com IA estimaram economizar 105 minutos por dia. No grupo de uso mais simples, a estimativa foi de 53 minutos. Essa diferença foi declarada pelos participantes e não medida diretamente no trabalho executado.</p>
+
+<h4 id="4-incentivo-da-liderança-e-associação-observada">4. Incentivo da liderança e associação observada</h4>
+
+<p>Participantes que disseram receber incentivo da liderança para experimentar IA estimaram economia diária de 84 minutos, contra 55 minutos entre os demais. Eles também apareceram com frequência 2,5 vezes maior no grupo classificado pela Atlassian como “colaboradores estratégicos de IA”.</p>
+
+<p>A pesquisa mostra uma associação, mas não permite concluir que o incentivo da liderança causou a economia. Equipes que já possuem mais autonomia, treinamento ou acesso a ferramentas também podem apresentar os dois resultados.</p>
+
+<h4 id="5-uso-declarado-do-tempo-para-aprender">5. Uso declarado do tempo para aprender</h4>
+
+<p>Os participantes classificados no nível mais alto de colaboração com IA foram 1,5 vez mais propensos a declarar que usavam o tempo economizado para aprender novas habilidades. O estudo não acompanhou o desenvolvimento dessas habilidades nem mediu seu efeito posterior no trabalho.</p>
+
+<h3 id="como-avaliar-ia-em-um-fluxo-de-trabalho">Como Avaliar IA em um Fluxo de Trabalho</h3>
+
+<p>Eu não começaria pela escolha da ferramenta. Primeiro selecionaria uma tarefa frequente, delimitada e cujo resultado possa ser revisado.</p>
+
+<p>Antes do experimento, registraria:</p>
+
+<ul>
+  <li>tempo necessário para concluir a tarefa;</li>
+  <li>quantidade de revisões;</li>
+  <li>erros encontrados;</li>
+  <li>pessoas envolvidas;</li>
+  <li>dados que a tarefa utiliza;</li>
+  <li>consequência de um resultado incorreto.</li>
+</ul>
+
+<p>O primeiro teste deveria utilizar informações não confidenciais ou um conjunto preparado para o experimento. Também seria necessário definir quem revisa o resultado e quais decisões não podem ser delegadas à IA.</p>
+
+<p>Durante o teste, eu observaria critérios diferentes conforme o problema:</p>
+
+<ul>
+  <li><strong>Rascunhos:</strong> tempo até a primeira versão utilizável, quantidade de edição e afirmações sem fonte.</li>
+  <li><strong>Tarefas repetitivas:</strong> taxa de execução correta, exceções e intervenções manuais.</li>
+  <li><strong>Busca de informações:</strong> cobertura das fontes, atualização e rastreabilidade das respostas.</li>
+  <li><strong>Apoio a decisões:</strong> alternativas relevantes, evidências apresentadas e sugestões rejeitadas.</li>
+  <li><strong>Aprendizado:</strong> capacidade de explicar ou aplicar o conteúdo sem depender da ferramenta.</li>
+</ul>
+
+<p>Depois do período definido, compararia os resultados com a linha de base. Uma redução no tempo só seria útil se não viesse acompanhada de mais erros, revisão excessiva ou exposição inadequada de dados.</p>
+
+<p>Eu ampliaria o uso apenas quando o ganho observado compensasse o custo da ferramenta, da integração e da supervisão. Se o experimento não produzir uma melhoria mensurável, encerrá-lo também é um resultado válido.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="IA" /><summary type="html"><![CDATA[Como interpretar uma pesquisa da Atlassian sobre IA no trabalho e validar seus resultados em um fluxo real.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.bpstrat.com.br/assets/f5a0d67abea260ea487fbb091e75b113_MD5.jpg" /><media:content medium="image" url="https://www.bpstrat.com.br/assets/f5a0d67abea260ea487fbb091e75b113_MD5.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Como Medir o Custo da Lentidão em uma Operação de Software</title><link href="https://www.bpstrat.com.br/post/o-custo-invis%C3%ADvel-da-lentid%C3%A3o/" rel="alternate" type="text/html" title="Como Medir o Custo da Lentidão em uma Operação de Software" /><published>2025-06-11T00:00:00-03:00</published><updated>2025-06-11T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/o-custo-invis%C3%ADvel-da-lentid%C3%A3o</id><content type="html" xml:base="https://www.bpstrat.com.br/post/o-custo-invis%C3%ADvel-da-lentid%C3%A3o/"><![CDATA[<p>Nem toda demora tem o mesmo custo. Atrasar uma experiência descartável por uma semana é diferente de manter uma falha crítica ativa, bloquear uma obrigação regulatória ou adiar um investimento cujo retorno depende de uma janela específica.</p>
+
+<p>No texto anterior, tratei dos <a href="/post/a-velocidade-como-vantagem-competitiva/">mecanismos pelos quais velocidade pode criar vantagem</a>. Aqui, a pergunta é complementar:</p>
+
+<blockquote>
+  <p><strong>Que custo cresce enquanto este trabalho permanece parado ou incompleto?</strong></p>
+</blockquote>
+
+<h2 id="custo-de-oportunidade">Custo de oportunidade</h2>
+
+<p>Recursos alocados a um projeto não podem ser usados simultaneamente em todas as outras alternativas. O custo relevante não é uma narrativa genérica sobre perder o mercado, mas a melhor alternativa que foi adiada ou abandonada.</p>
+
+<p>Eu registraria:</p>
+
+<ul>
+  <li>pessoas e orçamento comprometidos</li>
+  <li>outras iniciativas que aguardam a mesma capacidade</li>
+  <li>prazo em que a oportunidade ainda é relevante</li>
+  <li>evidência de demanda, adoção ou retorno esperado</li>
+  <li>custo de interromper o projeto atual</li>
+</ul>
+
+<p>Uma oportunidade sem prazo, demanda observável ou alternativa identificada não permite estimar um custo econômico apenas porque o desenvolvimento demorou.</p>
+
+<h2 id="custo-de-manter-uma-falha-ativa">Custo de manter uma falha ativa</h2>
+
+<p>Clientes não observam diretamente o ciclo de desenvolvimento, mas sentem por quanto tempo um problema permanece sem correção. O impacto depende da atividade afetada, da quantidade de pessoas expostas e da existência de alternativas.</p>
+
+<p><a href="https://www.zendesk.com/blog/customer-service/satisfaction/customer-service-statistics/">Dados da Zendesk</a> indicam que parte dos consumidores considera trocar de fornecedor depois de experiências ruins recorrentes. A pesquisa ajuda a dimensionar o risco, mas não demonstra que uma correção lenta isoladamente causará cancelamento.</p>
+
+<p>Para avaliar o caso local, eu acompanharia:</p>
+
+<ul>
+  <li>duração do problema</li>
+  <li>clientes e transações afetados</li>
+  <li>contatos de suporte associados</li>
+  <li>cancelamentos durante e depois do incidente</li>
+  <li>recuperação do uso após a correção</li>
+  <li>erros ou retrabalho introduzidos pela resposta</li>
+</ul>
+
+<h2 id="custo-de-capital">Custo de capital</h2>
+
+<p>Um ciclo mais longo pode exigir mais investimento antes de receita, economia ou redução de risco. A comparação precisa incluir adoção e operação, não somente a data do deploy.</p>
+
+<p>Indicadores possíveis:</p>
+
+<ul>
+  <li>desembolso acumulado antes do primeiro resultado</li>
+  <li>tempo entre entrega técnica e uso real</li>
+  <li>receita, economia ou risco evitado no período</li>
+  <li>custo de integração, suporte e manutenção</li>
+  <li>custo de mudar de direção se a hipótese falhar</li>
+</ul>
+
+<p>Em alguns casos, gastar mais tempo reduz risco e evita uma correção muito mais cara. Por isso, o objetivo não é minimizar toda duração, mas encontrar um ciclo compatível com impacto, incerteza e reversibilidade.</p>
+
+<h2 id="capacidade-parada-em-filas">Capacidade parada em filas</h2>
+
+<p>O tempo total mistura execução e espera. Um item pode passar poucos dias sendo trabalhado e semanas aguardando aprovação, ambiente, revisão ou informação externa.</p>
+
+<p>Eu separaria:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre>tempo total
+├── tempo em execução
+├── espera por pessoa ou decisão
+├── espera por ambiente ou ferramenta
+├── retrabalho
+└── bloqueio externo
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>Essa decomposição evita recomendar “programar mais rápido” quando o problema está em coordenação, dependências ou prioridade concorrente.</p>
+
+<h2 id="um-teste-antes-de-uma-transformação-ampla">Um teste antes de uma transformação ampla</h2>
+
+<p>Escolha um fluxo relevante, estabeleça uma linha de base e trate um gargalo por um período definido. Compare tempo, esforço, erros, retrabalho e o resultado econômico ou operacional que motivou a mudança.</p>
+
+<p>Se o ciclo diminuir sem alterar uma decisão ou resultado relevante, houve uma melhora de processo cujo valor ainda precisa ser demonstrado. Se o ganho vier acompanhado de mais falhas, supervisão ou carga operacional, a intervenção pode apenas ter transferido o custo.</p>
+
+<p>A lentidão merece atenção quando conseguimos relacioná-la a uma consequência. Essa relação transforma uma reclamação genérica sobre velocidade em uma decisão que pode ser priorizada, testada e revista.</p>
+
+<p>O próximo texto discute <a href="/post/a-qualidade-como-acelerador/">quando qualidade pode melhorar a velocidade de entrega</a>.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Produtividade" /><summary type="html"><![CDATA[Um método para relacionar tempo de entrega a oportunidade, incidentes, capital e capacidade sem presumir que toda demora destrói valor.]]></summary></entry><entry><title type="html">Quando Velocidade de Entrega Pode Criar Vantagem</title><link href="https://www.bpstrat.com.br/post/a-velocidade-como-vantagem-competitiva/" rel="alternate" type="text/html" title="Quando Velocidade de Entrega Pode Criar Vantagem" /><published>2025-06-09T00:00:00-03:00</published><updated>2025-06-09T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/a-velocidade-como-vantagem-competitiva</id><content type="html" xml:base="https://www.bpstrat.com.br/post/a-velocidade-como-vantagem-competitiva/"><![CDATA[<p>Velocidade de entrega não é uma vantagem competitiva por definição. Um ciclo mais curto pode antecipar feedback, reduzir o tempo de exposição a uma falha ou permitir que uma organização teste uma oportunidade antes. Também pode apenas levar uma decisão ruim mais rapidamente à produção.</p>
+
+<p>A pergunta útil não é “como entregar mais rápido?”, mas:</p>
+
+<blockquote>
+  <p><strong>Qual decisão ou resultado melhora se este ciclo ficar mais curto?</strong></p>
+</blockquote>
+
+<p><img src="/assets/ae91b238aef5c1d34ce5774e0796088b_MD5.jpg" alt="Ilustração sobre velocidade e estratégia no desenvolvimento de software" /></p>
+
+<h2 id="quando-chegar-antes-pode-importar">Quando chegar antes pode importar</h2>
+
+<p><a href="https://www.anderson.ucla.edu/faculty_pages/marvin.lieberman/publications/FMA2-SMH1998.pdf">Lieberman e Montgomery</a> descrevem mecanismos que podem favorecer quem entra primeiro, como liderança tecnológica, acesso antecipado a recursos escassos e custos de troca para clientes. Os autores também discutem desvantagens: o pioneiro absorve incerteza, pode investir na direção errada e permite que seguidores aprendam com seus erros.</p>
+
+<p>Por isso, eu não trataria velocidade como vantagem sem identificar um mecanismo concreto:</p>
+
+<ul>
+  <li>uma hipótese relevante será validada mais cedo</li>
+  <li>o feedback altera decisões posteriores</li>
+  <li>uma falha importante ficará menos tempo ativa</li>
+  <li>existe uma oportunidade cujo valor diminui com o tempo</li>
+  <li>aprendizado, dados ou distribuição se acumulam com o uso</li>
+  <li>decisões permanecem reversíveis caso a hipótese esteja errada</li>
+</ul>
+
+<p>Sem um desses mecanismos, entregar primeiro pode ser apenas uma diferença de calendário.</p>
+
+<h2 id="o-que-medir">O que medir</h2>
+
+<p>Se o objetivo for aprender antes, eu acompanharia:</p>
+
+<ul>
+  <li>tempo entre formular a hipótese e receber feedback utilizável</li>
+  <li>decisões alteradas pelo que foi observado</li>
+  <li>custo de interromper ou rever a aposta</li>
+  <li>uso, retenção ou outro resultado relacionado à hipótese</li>
+</ul>
+
+<p>Se o objetivo for responder mais rápido a problemas operacionais:</p>
+
+<ul>
+  <li>duração do incidente</li>
+  <li>clientes ou transações afetados</li>
+  <li>tempo até detectar, corrigir e recuperar o serviço</li>
+  <li>retrabalho e regressões produzidos pela correção</li>
+</ul>
+
+<p>Se o objetivo for reduzir tempo até retorno financeiro:</p>
+
+<ul>
+  <li>capital empregado antes da primeira receita ou economia</li>
+  <li>tempo até adoção real, não apenas até o deploy</li>
+  <li>margem, retenção ou custo operacional depois da entrega</li>
+</ul>
+
+<p>O indicador precisa representar o efeito esperado. Frequência de deploy, isoladamente, não demonstra aprendizado, adoção ou retorno.</p>
+
+<h2 id="capacidade-consumida-por-manutenção">Capacidade consumida por manutenção</h2>
+
+<p>Em uma <a href="https://stripe.com/files/reports/the-developer-coefficient.pdf">pesquisa de 2018 conduzida pela Stripe e pela Harris Poll</a>, os participantes estimaram que um desenvolvedor trabalhava, em média, 41,1 horas por semana e dedicava 13,5 horas a dívida técnica. O relatório também registrou 17,3 horas semanais com manutenção, categoria que incluía erros, depuração, refatoração e modificações.</p>
+
+<p>Esses valores vieram de estimativas dos respondentes e não devem ser transferidos automaticamente para outra empresa. Para avaliar o custo local, eu observaria:</p>
+
+<ul>
+  <li>tempo dedicado ao roadmap e à manutenção não planejada</li>
+  <li>horas gastas para compreender ou contornar limitações existentes</li>
+  <li>incidentes associados a componentes com dívida conhecida</li>
+  <li>mudanças ampliadas por dependências técnicas</li>
+  <li>itens de dívida ligados a um efeito operacional concreto</li>
+</ul>
+
+<p>O objetivo não é eliminar toda dívida. É identificar quais limitações reduzem a capacidade de mudar ou aumentam o risco em um contexto específico.</p>
+
+<h2 id="começar-pelo-gargalo">Começar pelo gargalo</h2>
+
+<p>Práticas de qualidade podem reduzir retrabalho e tornar mudanças mais previsíveis, mas exigem adoção e manutenção. A intervenção depende do que limita o fluxo:</p>
+
+<ul>
+  <li><strong>Regressões frequentes:</strong> avaliar testes automatizados ou TDD. <a href="https://research.ibm.com/publications/realizing-quality-improvement-through-test-driven-development-results-and-experiences-of-four-industrial-teams">Quatro estudos de caso industriais</a> registraram menor densidade de defeitos antes da entrega, acompanhada por aumento inicial do tempo de desenvolvimento. Os resultados descrevem as equipes estudadas, não uma garantia universal.</li>
+  <li><strong>Mudanças espalhadas por muitos componentes:</strong> revisar responsabilidades e dependências antes de iniciar uma refatoração ampla.</li>
+  <li><strong>Espera por revisão ou decisão:</strong> experimentar colaboração mais próxima e comparar tempo de calendário com o total de horas envolvidas.</li>
+  <li><strong>Filas ou dependências externas:</strong> mapear o fluxo e tratar a restrição que mantém itens parados.</li>
+</ul>
+
+<p>Antes e depois da intervenção, eu registraria tempo em execução, tempo em espera, defeitos, retrabalho, esforço total e frequência de entrega. Manteria a prática quando a melhora observada compensasse seu custo operacional.</p>
+
+<p>Velocidade pode criar vantagem quando muda o tempo de uma decisão, de uma resposta ou de um resultado que importa. Fora disso, ela continua sendo uma característica do processo — útil para investigar, insuficiente para sustentar uma promessa competitiva.</p>
+
+<p>O texto seguinte apresenta uma forma de <a href="/post/o-custo-invisível-da-lentidão/">medir o custo da lentidão em uma operação de software</a>. A terceira parte discute <a href="/post/a-qualidade-como-acelerador/">quando práticas de qualidade melhoram a capacidade de entrega</a>.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Produtividade" /><summary type="html"><![CDATA[Critérios para avaliar quando ciclos mais curtos reduzem o custo de aprender, responder a incidentes ou capturar uma oportunidade.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.bpstrat.com.br/assets/ae91b238aef5c1d34ce5774e0796088b_MD5.jpg" /><media:content medium="image" url="https://www.bpstrat.com.br/assets/ae91b238aef5c1d34ce5774e0796088b_MD5.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">CoALA como Referência para Arquiteturas de Agentes</title><link href="https://www.bpstrat.com.br/post/cognitive-architecture-md/" rel="alternate" type="text/html" title="CoALA como Referência para Arquiteturas de Agentes" /><published>2024-10-21T00:00:00-03:00</published><updated>2024-10-21T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/cognitive-architecture.md</id><content type="html" xml:base="https://www.bpstrat.com.br/post/cognitive-architecture-md/"><![CDATA[<p>Agentes de linguagem combinam modelos de linguagem com recursos externos, memória, ferramentas e fluxos de controle. Essas combinações criam novas possibilidades de automação, mas também introduzem riscos de respostas incorretas, ações indevidas e uso inadequado de dados.</p>
+
+<p>O artigo <strong>Cognitive Architectures for Language Agents (CoALA)</strong> propõe um framework conceitual para organizar esses sistemas. Ele descreve componentes modulares de memória, um espaço estruturado de ações e um processo de decisão. CoALA não é uma implementação pronta e não demonstra que agentes imitem processos humanos.</p>
+
+<p><img src="/assets/2aadd08ba3a0efe1c332f164d88135fc_MD5.jpg" alt="Ilustração sobre arquitetura cognitiva e aplicações corporativas com IA" /></p>
+
+<p>Usar essa estrutura pode ajudar uma equipe a explicitar onde o agente obtém informações, quais ações pode executar e como decide o próximo passo. O valor empresarial, porém, depende da implementação, das permissões, da qualidade dos dados e dos resultados observados em um caso de uso delimitado.</p>
+
+<p>Uma decomposição mais simples em modelo, estado, ferramentas e limites aparece em <a href="https://www.gpupo.com/posts/agentes-de-ia-alem-dos-copilotos/">Além dos copilotos: como pensar em agentes de IA</a>.</p>
+
+<h2 id="hipótese-de-arquitetura-inspirada-em-coala">Hipótese de arquitetura inspirada em CoALA</h2>
+
+<p>CoALA pode servir como referência conceitual para decompor um agente de atendimento em memória, ações e processo de decisão. Isso não fornece essas capacidades automaticamente: cada componente precisa ser implementado, restringido e avaliado.</p>
+
+<p>Em um experimento de atendimento multicanal, a arquitetura poderia incluir:</p>
+
+<ol>
+  <li><strong>Memória de trabalho:</strong> mantém apenas as informações necessárias para a interação atual.</li>
+  <li><strong>Memória de longo prazo:</strong> recupera dados autorizados do cliente e registros anteriores. Persistência não significa aprendizado automático; atualização, retenção e exclusão precisam de regras explícitas.</li>
+  <li><strong>Ações externas:</strong> consulta pedidos e bases de conhecimento. Operações que alteram estado, como aprovar uma devolução, exigem autorização, validação das regras de negócio e, nos casos de maior risco, revisão humana.</li>
+  <li><strong>Processo de decisão:</strong> seleciona entre responder, consultar uma ferramenta, solicitar informações ou encaminhar o atendimento. As decisões e suas fontes devem ser registradas para auditoria.</li>
+</ol>
+
+<p>Multimodalidade, continuidade entre canais e adaptação do estilo são capacidades adicionais, não consequências de adotar CoALA.</p>
+
+<p>Antes de ampliar o uso, compare o experimento com o fluxo atual usando:</p>
+
+<ul>
+  <li>taxa de resolução corretamente auditada;</li>
+  <li>encaminhamentos necessários e indevidos;</li>
+  <li>ações incorretas ou não autorizadas;</li>
+  <li>satisfação do cliente;</li>
+  <li>latência e custo por atendimento;</li>
+  <li>incidentes de privacidade e segurança.</li>
+</ul>
+
+<p>Os benefícios permanecem como hipóteses até que esses resultados sejam medidos. O experimento deve começar com ações reversíveis, permissões mínimas e critérios de interrupção definidos.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="IA" /><category term="Arquitetura" /><summary type="html"><![CDATA[O que o framework CoALA organiza — memória, ações e decisão — e como avaliar uma hipótese de agente de atendimento.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.bpstrat.com.br/assets/2aadd08ba3a0efe1c332f164d88135fc_MD5.jpg" /><media:content medium="image" url="https://www.bpstrat.com.br/assets/2aadd08ba3a0efe1c332f164d88135fc_MD5.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Inteligência Artificial no Combate à Fraude, Uma Oportunidade Ainda Pouco Explorada</title><link href="https://www.bpstrat.com.br/post/ia-no-combate-fraude-uma-oportunidade-pouco-explorada/" rel="alternate" type="text/html" title="Inteligência Artificial no Combate à Fraude, Uma Oportunidade Ainda Pouco Explorada" /><published>2024-05-16T00:00:00-03:00</published><updated>2024-05-16T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/IA-no-Combate-Fraude-uma-oportunidade-pouco-explorada</id><content type="html" xml:base="https://www.bpstrat.com.br/post/ia-no-combate-fraude-uma-oportunidade-pouco-explorada/"><![CDATA[<p>Em uma <a href="https://www.sas.com/pt_br/news/press-releases/2024/february/pesquisa-antifraude-ia-generativa.html">pesquisa realizada no fim de 2023</a> com aproximadamente 1.200 membros da Association of Certified Fraud Examiners, 18% dos respondentes disseram que suas organizações utilizavam inteligência artificial ou machine learning em iniciativas antifraude. Outros 32% declararam que pretendiam adotar essas tecnologias nos dois anos seguintes. Na América Latina, a intenção declarada de adoção chegou a 46%.</p>
+
+<p>A mesma pesquisa registrou que 83% dos profissionais consultados esperavam incorporar inteligência artificial generativa às iniciativas antifraude. Esses percentuais medem uso declarado e intenção de adoção. Eles não demonstram que a tecnologia foi implementada nem que melhorou a detecção de fraude.</p>
+
+<p>Uma <a href="https://cms.acfe.com/about-the-acfe/newsroom-for-media/press-releases/press-release-detail?s=2026-anti-fraud-technology-benchmarking-report-pr">nova edição da pesquisa, publicada em 2026</a>, registrou uso de IA ou ML por 25% das organizações representadas pelos respondentes. Minha interpretação é que o interesse cresceu mais rapidamente que a implementação. Como as duas edições utilizaram amostras diferentes, essa comparação indica uma tendência, mas não permite acompanhar as mesmas organizações ao longo do período.</p>
+
+<p>Os levantamentos também não sustentam promessas de maior precisão, análise em milésimos de segundo ou redução de perdas. Esses resultados dependem dos dados, do modelo, do limite de falsos positivos e da capacidade operacional de cada organização. É nesse nível que um projeto antifraude precisa ser avaliado.</p>
+
+<p>Antes de escolher o modelo ou a infraestrutura, <a href="https://www.gpupo.com/artigos/gestao-de-produto-e-machine-learningh-uma-combinacao-poderosa-para-impulsionar-o-futuro-das-empresas/">formular o problema de produto para machine learning</a> ajuda a explicitar a decisão apoiada, a linha de base e os custos de falsos positivos e negativos.</p>
+
+<h3 id="hipótese-de-sistema-para-fraude-em-seguros-de-saúde">Hipótese de Sistema para Fraude em Seguros de Saúde</h3>
+
+<p>A hipótese é usar dados históricos de solicitações de reembolso para priorizar casos que precisam de revisão. O modelo não determinaria sozinho se houve fraude. Ele atribuiria um indicador de risco para apoiar a análise humana.</p>
+
+<h4 id="fluxo-a-ser-testado">Fluxo a ser testado</h4>
+
+<ol>
+  <li>identificar solicitações anteriores com resultado conhecido;</li>
+  <li>selecionar apenas informações disponíveis no momento da análise;</li>
+  <li>estabelecer o processo atual como linha de base;</li>
+  <li>treinar um modelo inicial e comparar seus alertas com essa linha de base;</li>
+  <li>encaminhar casos de maior risco para revisão;</li>
+  <li>registrar o resultado da revisão para avaliar e ajustar o modelo.</li>
+</ol>
+
+<h4 id="condições-para-o-experimento">Condições para o experimento</h4>
+
+<p>Antes da implementação, seria necessário verificar:</p>
+
+<ul>
+  <li>qualidade e representatividade dos dados históricos;</li>
+  <li>critérios usados para confirmar uma fraude;</li>
+  <li>impacto de falsos positivos sobre segurados e analistas;</li>
+  <li>capacidade da equipe para revisar os alertas;</li>
+  <li>controles de acesso às informações;</li>
+  <li>mudanças de comportamento que possam degradar o modelo.</li>
+</ul>
+
+<p>Python e Scikit-Learn podem ser avaliados durante a prototipação, mas a escolha da infraestrutura depende do volume de dados, dos requisitos de segurança e da capacidade operacional da equipe. O uso de uma plataforma de nuvem, por si só, não garante robustez nem segurança.</p>
+
+<h4 id="critério-de-validação">Critério de Validação</h4>
+
+<p>Sem um conjunto de dados identificado, uma linha de base e um experimento controlado, não é possível estimar quanto esse sistema reduziria as fraudes.</p>
+
+<p>Eu avaliaria o projeto comparando o processo atual com o modelo proposto. A validação deveria registrar:</p>
+
+<ul>
+  <li>fraudes detectadas antes e depois;</li>
+  <li>precisão e recall do modelo;</li>
+  <li>falsos positivos enviados para análise;</li>
+  <li>custo da revisão manual;</li>
+  <li>perdas evitadas no período;</li>
+  <li>comportamento do modelo diante de novos padrões de fraude.</li>
+</ul>
+
+<p>O sistema só deveria avançar para produção se melhorar a detecção sem criar um volume de revisões incompatível com a capacidade operacional da seguradora.</p>]]></content><author><name>Gilmar Pupo</name></author><summary type="html"><![CDATA[Panorama sobre o uso ainda limitado de IA no combate à fraude e o potencial de machine learning e IA generativa na prevenção.]]></summary></entry><entry><title type="html">Contextos Longos em LLMs: Capacidade não é Uso Efetivo</title><link href="https://www.bpstrat.com.br/post/longer-context/" rel="alternate" type="text/html" title="Contextos Longos em LLMs: Capacidade não é Uso Efetivo" /><published>2024-05-15T00:00:00-03:00</published><updated>2024-05-15T00:00:00-03:00</updated><id>https://www.bpstrat.com.br/post/longer_context</id><content type="html" xml:base="https://www.bpstrat.com.br/post/longer-context/"><![CDATA[<p>A janela de contexto define quanto conteúdo tokenizado um modelo pode receber durante uma execução. Uma janela maior permite enviar documentos ou históricos mais extensos, mas não demonstra que o modelo localizará e usará corretamente todas as informações presentes.</p>
+
+<h2 id="o-que-muda-com-uma-janela-maior">O que muda com uma janela maior</h2>
+
+<p>Informações que excedem a janela precisam ser removidas, resumidas ou recuperadas por outro mecanismo. Quando cabem na janela, ficam disponíveis ao modelo durante aquela execução. Isso não equivale a memória persistente: lembrar informações entre sessões exige armazenamento e recuperação externos.</p>
+
+<p>Uma janela maior pode ser útil para analisar um documento completo, comparar vários textos, manter uma conversa extensa ou trabalhar com uma base de código. O benefício depende da tarefa, da distribuição da informação relevante e da capacidade efetiva do modelo.</p>
+
+<h2 id="limite-declarado-e-capacidade-efetiva">Limite declarado e capacidade efetiva</h2>
+
+<p>O estudo <a href="https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00638/119630/Lost-in-the-Middle-How-Language-Models-Use-Long">Lost in the Middle</a> avaliou modelos em perguntas sobre vários documentos e recuperação de pares chave-valor. Nos modelos e tarefas estudados, o desempenho variou conforme a posição da informação: foi frequentemente melhor no início ou no fim e pior quando o conteúdo relevante estava no meio.</p>
+
+<p>Esse resultado não deve ser transferido automaticamente para todo modelo atual, mas demonstra por que o tamanho máximo anunciado não basta como critério de escolha. A aplicação precisa testar a tarefa real nas posições e extensões relevantes.</p>
+
+<h2 id="custos-e-alternativas">Custos e alternativas</h2>
+
+<p>Enviar mais tokens pode aumentar latência, custo e uso de memória. Conteúdo irrelevante também pode competir com as instruções e evidências necessárias. Além disso, incluir documentos completos amplia a quantidade de dados exposta ao provedor ou ao ambiente de inferência.</p>
+
+<p>Uma análise complementar sobre <a href="https://www.gpupo.com/posts/custo-da-janela-de-contexto/">a janela de contexto como variável de custo</a> mostra quais medidas ajudam a tornar esse consumo visível em um fluxo de trabalho.</p>
+
+<p>Antes de usar todo o contexto disponível, eu compararia:</p>
+
+<ul>
+  <li>contexto completo;</li>
+  <li>recuperação dos trechos mais relevantes;</li>
+  <li>resumo estruturado;</li>
+  <li>uma combinação de recuperação e contexto longo.</li>
+</ul>
+
+<p>A melhor opção depende de quanto material precisa ser relacionado, da precisão exigida, das permissões dos dados e do custo aceitável.</p>
+
+<h2 id="como-avaliar">Como avaliar</h2>
+
+<p>Monte um conjunto de casos representativos e varie deliberadamente o tamanho do conteúdo e a posição da evidência. Meça:</p>
+
+<ul>
+  <li>respostas corretas e sustentadas pelo texto;</li>
+  <li>informações relevantes omitidas;</li>
+  <li>afirmações sem suporte;</li>
+  <li>latência;</li>
+  <li>quantidade de tokens e custo;</li>
+  <li>comportamento quando a entrada excede o limite.</li>
+</ul>
+
+<p>Eu escolheria uma janela maior somente quando ela superar alternativas mais simples nessa comparação. Capacidade nominal é um limite de entrada; utilidade depende do desempenho observado na tarefa.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="IA" /><summary type="html"><![CDATA[Como avaliar janelas de contexto longas, seus custos e a capacidade real do modelo de localizar e usar informações relevantes.]]></summary></entry></feed>

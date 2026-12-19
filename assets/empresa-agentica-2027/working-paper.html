@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Working paper sobre a economia agêntica e suas consequências para serviços, concorrência e estratégia empresarial em 2027.">
+<title>Torne sua empresa legível para os agentes de IA</title>
+<style>
+:root{--ink:#152925;--dark:#092923;--paper:#f8f7f2;--white:#fff;--muted:#586963;--line:#d8ded5;--accent:#2b7060;--mint:#a9dac1;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--readwidth:780px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:36px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}a{color:#17634f;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e6a64a;outline-offset:4px}.skip{position:absolute;left:10px;top:-90px;background:white;padding:10px;z-index:10}.skip:focus{top:10px}.progress{position:fixed;top:0;left:0;width:0;height:3px;background:#7ccca4;z-index:100}
+.hero{background:var(--dark);color:#f8f7f1;position:relative;overflow:hidden}.hero:before{content:'';position:absolute;right:-200px;top:-280px;width:700px;height:700px;border:1px solid #ffffff12;border-radius:50%;box-shadow:0 0 0 90px #ffffff08,0 0 0 180px #ffffff06;pointer-events:none}.hero-inner{max-width:1280px;margin:auto;padding:34px 64px 65px;position:relative}.masthead{display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #ffffff30;padding-bottom:20px;color:#c7d8d0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}.tools{display:flex;gap:18px;align-items:center}.print{background:transparent;border:1px solid #a9dac180;color:#e6f4ec;font:inherit;letter-spacing:0;text-transform:none;padding:7px 14px;border-radius:5px;cursor:pointer}.print:hover{background:#ffffff14}.hero h1{font:normal clamp(44px,6.8vw,88px)/1.03 var(--serif);letter-spacing:-.047em;max-width:1020px;margin:64px 0 26px}.hero h1 em{color:var(--mint);font-style:normal}.subtitle{max-width:820px;font-size:clamp(18px,2.1vw,25px);line-height:1.45;letter-spacing:-.02em;color:#d9e6df;margin:0 0 38px}.epigraph{border-left:2px solid var(--mint);padding:0 0 0 20px;margin:0 0 36px;max-width:760px}.epigraph p{font:italic 21px/1.5 var(--serif);margin:0 0 8px}.epigraph cite{font:13px/1.5 var(--sans);color:#b9d5c8;font-style:normal}.epigraph a{color:inherit}.readlink{display:inline-flex;gap:13px;align-items:center;text-decoration:none;background:#b4e5cc;color:#092923;font-size:14px;font-weight:700;border-radius:4px;padding:11px 18px}.readlink:hover{background:#e3f9eb}.layout{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:236px minmax(0,1fr);gap:66px;padding:55px 64px 85px}.sidebar{align-self:start;position:sticky;top:30px;max-height:calc(100vh - 60px);overflow:auto;scrollbar-width:thin;padding-right:10px}.sidebar summary{font-size:12px;color:var(--muted);letter-spacing:.11em;font-weight:700;text-transform:uppercase;cursor:pointer;margin:0 0 15px}.sidebar nav{display:flex;flex-direction:column;border-left:1px solid var(--line);gap:1px}.sidebar nav a{display:block;color:#52645d;font-size:13px;line-height:1.4;padding:8px 12px;text-decoration:none;border-left:2px solid transparent;margin-left:-1px}.sidebar nav a.active{border-left-color:var(--accent);color:#145541;font-weight:700;background:#e9eee7}.sidebar nav a:hover{color:#145541;background:#edf1ea}.article{min-width:0;max-width:var(--readwidth)}.chapter{margin:0 0 56px;padding-top:22px;border-top:1px solid var(--line);scroll-margin-top:24px}.chapter:first-child{padding-top:0;border:0}.chapter h2{font:normal clamp(30px,3.6vw,44px)/1.13 var(--serif);letter-spacing:-.035em;color:#16392e;margin:0 0 27px}.chapter h3{font:600 21px/1.36 var(--sans);letter-spacing:-.025em;margin:35px 0 13px}.chapter h4{font:650 16px/1.35 var(--sans);margin:0 0 12px}.chapter p{margin:0 0 18px;overflow-wrap:break-word}.chapter p,.chapter li{font-size:16px;line-height:1.78}.chapter ul,.chapter ol{padding-left:24px;margin:14px 0 23px}.chapter li{margin:0 0 8px;padding-left:3px}.chapter li::marker{color:#427b65}.chapter blockquote{margin:26px 0;border-left:3px solid #7ba68e;background:#edf1e9;padding:16px 20px;color:#264c40}.chapter blockquote p:last-child{margin-bottom:0}.chapter hr{border:0;border-top:1px solid var(--line);margin:32px 0}.chapter strong{font-weight:700;color:#173e31}.chapter code{font-family:ui-monospace,monospace;font-size:.9em;background:#e9eee6;padding:1px 4px;border-radius:3px}.abstract{background:#e9eee6;padding:32px!important;border-radius:5px}.abstract h2{font-size:31px}.abstract p:last-child{margin-bottom:0}.cite{font-size:.69em;line-height:0;margin-left:2px;white-space:nowrap}.cite a{text-decoration:none;font-weight:650}.tablewrap{margin:25px 0 29px;overflow-x:auto;border:1px solid var(--line);border-radius:5px;background:#fff;scrollbar-width:thin}.tablewrap table{border-collapse:collapse;width:100%;min-width:430px;text-align:left;font-size:14px;line-height:1.55}.tablewrap th{background:#e5ece5;color:#1b4838;font-weight:650}.tablewrap th,.tablewrap td{padding:13px 15px;vertical-align:top;border-bottom:1px solid #dce3dc}.tablewrap tr:last-child td{border-bottom:0}.tablewrap tr:nth-child(even) td{background:#f6f8f4}.tablewrap td:first-child{font-weight:600}.chart,.model,.moat{margin:28px 0;padding:25px 28px;border:1px solid #cbd9cd;background:#fff;border-radius:6px}.chart h4{font-size:17px;color:#173e31}.legend{display:flex;gap:18px;color:var(--muted);font-size:12px;margin:12px 0 24px}.legend span{display:flex;align-items:center;gap:7px}.legend i{display:inline-block;width:11px;height:11px;border-radius:1px;background:#98b3a6}.legend span:nth-child(2) i{background:#287a63}.chartgroup{margin-bottom:20px}.chartgroup p{font-weight:650;line-height:1.4;margin:0 0 10px}.chartgroup small{font-weight:400;color:var(--muted);display:block;font-size:12px}.barrow{display:flex;align-items:center;gap:10px;margin:8px 0;color:#365447;font-size:13px;font-weight:650}.bar{width:var(--w);flex-shrink:0;height:23px;border-radius:2px;min-width:1px;display:inline-block;background:#98b3a6}.bar.new{background:#287a63}.source{font-size:12px!important;color:#61716a;line-height:1.55!important;margin:12px 0 0!important}.model{text-align:center;background:#f0f3ec}.modelbox{padding:14px;background:#fff;border:1px solid #b7c9bb;border-radius:5px;max-width:430px;margin:auto;display:flex;flex-direction:column;color:#204436}.modelbox b{font-size:15px}.modelbox span{font-size:12px;line-height:1.5;color:#536b60;margin-top:4px}.modelbox.featured{background:#145844;border-color:#145844;color:#fff}.modelbox.featured span{color:#d9ebe2}.connector{width:1px;height:28px;background:#819e8d;margin:auto;position:relative}.connector:after{content:'▼';font-size:10px;position:absolute;bottom:-5px;left:-4.5px;color:#819e8d}.branch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.branch>div{padding:13px 7px;border:1px solid #b7c9bb;border-radius:4px;background:#fff;color:#204436;font-size:13px;font-weight:650;line-height:1.4}.branch .modelbox{width:100%;min-width:0;padding:12px 6px}.branch .modelbox b{font-size:13px}.moat{padding:15px 20px}.moat>div{display:flex;flex-direction:column;gap:3px;padding:12px 0;border-bottom:1px solid var(--line)}.moat>div:last-child{border:0}.moat small{color:#586963;font-size:10px;font-weight:700;letter-spacing:.09em}.moat b{font-size:17px;color:#204436}.moat span{font-size:14px;color:#52645d}.statgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:20px 0 8px}.statgrid>div{border:1px solid #cbd9cd;background:#fff;border-radius:5px;padding:20px 17px;display:flex;flex-direction:column;gap:9px}.statgrid strong{font:normal 45px/1 var(--serif);letter-spacing:-.04em;color:#1b624a}.statgrid span{font-size:13px;line-height:1.45;color:#405e50}.references{list-style:none!important;padding:0!important}.references li{display:grid;grid-template-columns:25px minmax(0,1fr);gap:6px;padding:12px 0 16px!important;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.refnumber{color:#236a53;font-weight:700;display:inline;margin-right:8px}.sectionintro{font-size:17px;color:#456259}.footer{border-top:1px solid var(--line);max-width:1280px;margin:auto;padding:24px 64px 40px;color:var(--muted);font:13px/1.6 var(--sans);display:flex;justify-content:space-between;gap:20px}.footer a{white-space:nowrap}
+@media(max-width:1000px){.hero-inner{padding:26px 38px 50px}.layout{padding:40px 38px 70px;gap:34px;grid-template-columns:190px minmax(0,1fr)}.footer{padding:24px 38px}.sidebar nav a{font-size:12px}}@media(max-width:720px){html{scroll-padding-top:15px}.hero-inner{padding:20px 22px 38px}.masthead{font-size:10px;letter-spacing:.08em;gap:10px;align-items:flex-start}.tools{gap:6px}.print{padding:5px 8px;white-space:nowrap}.hero h1{margin:42px 0 22px;font-size:clamp(43px,10vw,61px)}.subtitle{margin-bottom:28px}.epigraph{padding-left:15px;margin-bottom:26px}.epigraph p{font-size:19px}.layout{display:block;padding:20px 20px 45px}.sidebar{position:static;max-height:none;padding:0;margin-bottom:25px;background:#e8eee6;padding:13px 15px;border-radius:4px}.sidebar summary{margin:0}.sidebar details[open] summary{margin-bottom:12px}.sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:0;gap:2px}.sidebar nav a{padding:6px 7px;margin:0}.abstract{padding:22px!important}.chapter{margin:0 0 40px;scroll-margin-top:6px}.chapter h2{font-size:32px}.chapter h3{font-size:19px;margin:28px 0 12px}.chapter p,.chapter li{font-size:16px;line-height:1.7}.chart,.model,.moat{padding:18px 15px}.statgrid{gap:5px}.statgrid>div{padding:14px 9px}.statgrid strong{font-size:35px}.statgrid span{font-size:11px}.footer{display:block;padding:20px}.footer a{display:inline-block;margin-top:8px}.branch{gap:5px}.branch .modelbox span{font-size:10px}.branch .modelbox b{font-size:11px}.tablewrap table{font-size:13px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:#fff;color:#000;font-size:10pt}.progress,.tools,.readlink,.sidebar,.footer a,.skip{display:none!important}.hero{background:#fff;color:#000;overflow:visible;border-bottom:1px solid #999}.hero:before{display:none}.hero-inner{padding:0 0 20px}.masthead,.epigraph cite,.epigraph a,.subtitle{color:#333}.hero h1{margin:24px 0 18px;font-size:36pt}.hero h1 em{color:inherit}.layout{display:block;padding:20px 0 0}.article{max-width:none}.chapter{margin-bottom:22px}.chapter h2{font-size:24pt;break-after:avoid}.chapter h3{break-after:avoid}.chapter p,.chapter li{font-size:10.5pt;line-height:1.5}.chapter{padding-top:12px}.chart,.model,.moat,.statgrid,tr,blockquote{break-inside:avoid}.tablewrap{overflow:visible}.tablewrap table{min-width:0;font-size:9pt}.tablewrap th,.tablewrap td{padding:6px}a{color:#000}.footer{padding:15px 0}.abstract{background:#f3f3f3!important;padding:14px!important}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{margin:17mm}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#resumo">Ir ao conteúdo</a><div class="progress" aria-hidden="true"></div>
+<header class="hero"><div class="hero-inner">
+<div class="masthead"><span>Working paper · 18 de dezembro de 2026</span><div class="tools"><button class="print" onclick="window.print()">Imprimir / PDF</button></div></div>
+<h1>Torne sua empresa <em>legível para os agentes de IA</em></h1>
+<p class="subtitle">Perspectivas para 2027: a transformação dos serviços, das relações comerciais e das vantagens competitivas na economia agêntica.</p>
+<blockquote class="epigraph"><p lang="en">“You have to make your business legible to the agents.”</p><cite>— Jeff Weinstein, Stripe, citado pela <a href="#ref-4">Andreessen Horowitz</a> em dezembro de 2026.</cite></blockquote>
+<a class="readlink" href="#resumo">Ler o paper <span aria-hidden="true">↓</span></a>
+</div></header>
+<div class="layout"><aside class="sidebar"><details open><summary>Neste paper</summary><nav aria-label="Sumário"><a href="#resumo" class="active" aria-current="location">Resumo</a><a href="#introducao">Introdução</a><a href="#referencial">Referencial teórico</a><a href="#evidencias">Evidências de 2026</a><a href="#modelo">Modelo conceitual</a><a href="#hipoteses">Hipóteses para 2027</a><a href="#setores">Setores</a><a href="#clone">Defesa contra clones</a><a href="#brasil">Brasil</a><a href="#cenarios">Cenários</a><a href="#indicadores">O que acompanhar</a><a href="#empresarios">Para empresários</a><a href="#conclusao">Conclusão</a><a href="#leituras">Leituras comentadas</a><a href="#referencias">Referências</a></nav></details></aside><main class="article"><section id="resumo" class="chapter abstract"><h2>Resumo</h2><p>Este ensaio investiga a hipótese de que 2027 poderá representar o início de uma transformação na relação entre empresas e consumidores, decorrente da popularização de agentes pessoais de inteligência artificial capazes de pesquisar, negociar, executar tarefas e acompanhar resultados. Diferentemente das primeiras aplicações de IA generativa, centradas na produtividade individual, a economia agêntica introduz uma nova camada de intermediação comercial: agentes generalistas representam consumidores, enquanto agentes especializados disponibilizam conhecimento, produtos, serviços e capacidades operacionais de empresas. A partir de trabalhos acadêmicos, pesquisas de mercado, declarações de executivos e iniciativas tecnológicas disponíveis até dezembro de 2026, examinamos as consequências possíveis dessa transformação para distribuição comercial, software, concorrência e estratégia empresarial. Propomos sete hipóteses observáveis e três cenários para 2027, distinguindo evidência de projeção.</p>
+<p><strong>Palavras-chave:</strong> economia agêntica; agentes de IA; custos de transação; interoperabilidade; clientes não humanos; estratégia empresarial.</p>
+</section>
+<section id="introducao" class="chapter "><h2>Introdução</h2><p>A transformação que começa a se manifestar no final de 2026 não se limita à capacidade de produzir textos, imagens ou software utilizando inteligência artificial. O fenômeno mais relevante para este estudo é a possibilidade de delegar a interação com serviços digitais.</p>
+<p>Ao longo das últimas décadas, as empresas transferiram parte significativa de seus processos operacionais para os próprios consumidores. Pessoas passaram a pesquisar produtos, preencher formulários, realizar operações bancárias, acompanhar entregas e administrar solicitações utilizando interfaces digitais. Os agentes podem reverter parcialmente essa transferência de trabalho, permitindo que o consumidor delegue a operação de sistemas.</p>
+<p>A hipótese central é que 2027 poderá marcar o início da passagem de uma economia digital operada diretamente por pessoas para uma economia digital progressivamente mediada por agentes. Não se trata de prever o desaparecimento de websites ou aplicativos, mas de compreender o valor econômico dessas interfaces quando sua operação pode ser delegada.</p>
+<h3>1.1. Método e limites</h3>
+<p>Trata-se de um ensaio prospectivo baseado em uma revisão narrativa de fontes selecionadas entre 2025 e dezembro de 2026: literatura acadêmica, estudos de mercado, documentos de política concorrencial e documentação técnica de fornecedores. Não é uma revisão sistemática, levantamento representativo de empresas ou previsão quantitativa de adoção em 2027. As hipóteses e cenários apresentados são interpretações deste ensaio. Anúncios de fornecedores são evidências de iniciativas e estratégias, não necessariamente de eficácia comprovada em produção. Os trechos em português são traduções livres.</p>
+</section>
+<section id="referencial" class="chapter "><h2>Referencial teórico</h2><h3>2.1. Microsoft Research: a relação entre empresas e consumidores</h3>
+<p>Rothschild et al. (2025), no preprint <em>The Agentic Economy</em>, afirmam:</p>
+<blockquote>
+<p>“The more profound economic impact lies in reducing communication frictions between consumers and businesses.”</p>
+</blockquote>
+<p>Tradução: o impacto econômico mais profundo está na redução das fricções de comunicação entre consumidores e empresas. <sup class="cite"><a href="#ref-1">[1]</a></sup></p>
+<p>O trabalho propõe distinguir agentes assistentes que representam consumidores e agentes de serviço que representam empresas. A redução da fricção pode tornar comercialmente viáveis interações previamente limitadas pelo esforço de comunicação. Entretanto, uma tecnologia capaz de conversar de maneira flexível não garante acesso irrestrito a fornecedores: abertura, governança e incentivos comerciais condicionam o resultado.</p>
+<p>Um consumidor que permanece com determinado fornecedor para evitar o esforço de pesquisa e contratação poderá delegar parte dessa atividade. Nossa hipótese é que a inércia comercial perderá força em alguns mercados, não em todos.</p>
+<h3>2.2. NBER: custos de transação</h3>
+<p>Shahidi et al. (2025/2026), em <em>The Coasean Singularity? Demand, Supply, and Market Design with AI Agents</em>, examinam os agentes como participantes de mercados capazes de pesquisar, negociar e transacionar.</p>
+<blockquote>
+<p>“agents create efficiency gains from lower search, communication, and contracting costs”</p>
+</blockquote>
+<p>Tradução: agentes produzem ganhos de eficiência pela redução dos custos de busca, comunicação e contratação. <sup class="cite"><a href="#ref-2">[2]</a></sup></p>
+<p>Essa abordagem se relaciona à tradição econômica dos custos de transação associada a Ronald Coase. Algumas trocas economicamente interessantes deixam de ocorrer porque os custos de encontrar, avaliar e contratar uma alternativa excedem seus benefícios. Reduzir esses custos pode alterar quais relações comerciais se tornam viáveis. Os autores também discutem fricções novas, como congestionamento e obscurecimento de preços. A eficiência resultante precisa, portanto, ser demonstrada.</p>
+<h3>2.3. Gartner: arbitragem agêntica</h3>
+<p>Em julho de 2026, George Brocklehurst, do Gartner, declarou:</p>
+<blockquote>
+<p>“Agentic systems deliver outcomes directly, bypassing traditional user experience (UX)-heavy applications and making the software invisible.”</p>
+</blockquote>
+<p>Tradução: sistemas agênticos entregam resultados diretamente, contornando aplicações fortemente dependentes da experiência de usuário e tornando o software invisível. <sup class="cite"><a href="#ref-3">[3]</a></sup></p>
+<p>O Gartner denomina esse fenômeno <em>agentic arbitrage</em> e estima até US$ 234 bilhões em gastos com aplicações empresariais expostos à transformação até 2030, aproximadamente 20% do gasto projetado com SaaS empresarial. Não se trata de perda já realizada nem de estimativa específica para 2027.</p>
+<p>O serviço disponibilizado por uma aplicação pode continuar valioso mesmo quando sua interface deixa de ser a principal razão para contratá-la. O risco maior, segundo nossa interpretação, recai sobre aplicações cujo diferencial depende de concentrar atividades que um agente externo consiga orquestrar de maneira equivalente.</p>
+<h3>2.4. Stripe: a legibilidade das empresas</h3>
+<p>No artigo de Immerman e McGuiness publicado pela Andreessen Horowitz em 17 de dezembro de 2026, Jeff Weinstein, executivo da Stripe, afirma:</p>
+<blockquote>
+<p>“You have to make your business legible to the agents.”</p>
+</blockquote>
+<p>Tradução: é necessário tornar seu negócio legível para os agentes. <sup class="cite"><a href="#ref-4">[4]</a></sup></p>
+<p>A observação desloca parte do problema empresarial da experiência visual para a capacidade de descrever ofertas, preços, restrições e operações de forma interpretável. Para o fornecedor, não basta ser encontrado: é necessário que o agente entenda a oferta e consiga utilizá-la dentro das autorizações existentes.</p>
+<h3>2.5. OCDE: a possibilidade de novos intermediários</h3>
+<p>Em novembro de 2026, a OCDE publicou <em>Competition and Agentic AI</em> e observou:</p>
+<blockquote>
+<p>“Agentic AI systems could reduce dependence on existing intermediaries but may themselves become important routes to customers.”</p>
+</blockquote>
+<p>Tradução: sistemas agênticos podem reduzir a dependência de intermediários existentes, mas eles próprios podem se tornar importantes vias de acesso aos clientes. <sup class="cite"><a href="#ref-5">[5]</a></sup></p>
+<p>A organização examina oportunidades concorrenciais e riscos de concentração, seleção enviesada, restrição de acesso e coordenação anticoncorrencial. O interesse do consumidor nem sempre estará alinhado ao do operador de seu agente.</p>
+<h3>2.6. Clientes não humanos</h3>
+<p>Don Scheibenreif e Mark Raskino, em <em>When Machines Become Customers</em> (2023), já discutiam máquinas como atores capazes de comprar em nome de pessoas e organizações <sup class="cite"><a href="#ref-6">[6]</a></sup>. Os agentes pessoais ampliam o alcance dessa discussão para serviços não necessariamente vinculados a um dispositivo físico.</p>
+<p>A contribuição deste ensaio é combinar esses referenciais com produtos que se tornaram disponíveis em 2026 e extrair consequências verificáveis para 2027.</p>
+</section>
+<section id="evidencias" class="chapter "><h2>Ponto de partida: evidências de 2026</h2><div class="chart" role="img" aria-label="Grandes empresas: 27% em 2025 e 40% em 2026. Empresas menores: aproximadamente 22% nos dois anos."><h4>Adoção de agentes em escala</h4><div class="legend"><span><i></i>2025</span><span><i></i>2026</span></div><div class="chartgroup"><p>Grandes empresas <small>Receita anual &gt; US$ 1 bi</small></p><div class="barrow"><div class="bar old" style="--w:27%"></div><b>27%</b></div><div class="barrow"><div class="bar new" style="--w:40%"></div><b>40%</b></div></div><div class="chartgroup"><p>Organizações menores</p><div class="barrow"><div class="bar old" style="--w:22%"></div><b>≈22%</b></div><div class="barrow"><div class="bar new" style="--w:22%"></div><b>22%</b></div></div><p class="source">McKinsey, 2026. Percentual dos respondentes que reportaram escalar agentes; as barras representam uma escala de 0 a 100%. <a href="#ref-7">Fonte [7]</a>.</p></div><h3>3.1. Adoção e desenvolvimento de software</h3>
+<p>A pesquisa global da McKinsey de agosto de 2026 reporta:</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Tabela de dados"><table>
+<thead>
+<tr>
+<th>Indicador</th>
+<th align="right">2025</th>
+<th align="right">2026</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Respondentes de grandes empresas (receita anual superior a US$ 1 bilhão) que reportam escalar agentes em uma ou mais funções</td>
+<td align="right">27%</td>
+<td align="right">40%</td>
+</tr>
+<tr>
+<td>Respondentes de organizações abaixo desse patamar que reportam escalar agentes</td>
+<td align="right">aproximadamente 22%</td>
+<td align="right">22%</td>
+</tr>
+</tbody></table></div>
+<p>Adicionalmente, 32% dos respondentes informaram que suas organizações haviam desistido de adquirir ao menos um produto ou funcionalidade de software porque conseguiam desenvolver internamente a capacidade com agentes de programação <sup class="cite"><a href="#ref-7">[7]</a></sup>. Isso não demonstra que 32% do mercado de software tenha sido substituído. Mostra que uma decisão de substituir pelo menos uma aquisição já ocorreu em parte da amostra.</p>
+<p>O Economic Index da Anthropic de dezembro de 2026 identifica crescimento de atividades agênticas nos seus dados de uso, incluindo tarefas administrativas e de atendimento <sup class="cite"><a href="#ref-8">[8]</a></sup>. A base é específica de seu ecossistema e não representa toda a economia.</p>
+<h3>3.2. O agente pessoal se torna um produto distribuído</h3>
+<p>Em setembro de 2026, a OpenAI apresentou os dots como assistentes persistentes e, em dezembro, anunciou a ampliação para o plano Plus e outros planos. Seus exemplos incluem acompanhar despesas, procurar ofertas, monitorar oportunidades e apoiar atividades de vendas. O conceito combina memória, acompanhamento de objetivos, computador em nuvem e ferramentas conectadas <sup class="cite"><a href="#ref-9">[9]</a></sup>. Esses anúncios descrevem o produto e seus objetivos, não demonstram que todo usuário obtenha os resultados citados.</p>
+<p>A Meta, por sua vez, disponibiliza o Muse Connector Platform, por meio do qual fornecedores podem submeter conectores para avaliação. Sua documentação exige melhoria real em relação à navegação pelo agente, como dados melhores, acesso à conta, operações confiáveis e redução de etapas <sup class="cite"><a href="#ref-10">[10]</a></sup>. Não se trata apenas de publicar um chatbot: uma empresa fornece uma capacidade que o agente do cliente pode descobrir.</p>
+<h3>3.3. Casos setoriais e grau de maturidade</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Tabela de dados"><table>
+<thead>
+<tr>
+<th>Setor</th>
+<th>Iniciativa</th>
+<th>O que a evidência permite afirmar</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Jurídico</td>
+<td>Thomson Reuters CoCounsel</td>
+<td>Conector MCP experimental delega pesquisa, elaboração e revisão ao agente jurídico. O raciocínio especializado permanece no fornecedor.</td>
+</tr>
+<tr>
+<td>Varejo</td>
+<td>Google e Shopify, Universal Commerce Protocol (UCP)</td>
+<td>Padrão anunciado em 2026 para interoperabilidade comercial; disponibilidade de checkout depende de parceiros, região e elegibilidade.</td>
+</tr>
+<tr>
+<td>Turismo</td>
+<td>Sabre e BizTrip AI</td>
+<td>Parceria anunciada para combinar inventário, conectividade e assistentes de viagens, com APIs e MCP. Não equivale à adoção universal de viagens autônomas.</td>
+</tr>
+<tr>
+<td>Logística</td>
+<td>C.H. Robinson</td>
+<td>Segundo a Microsoft, utiliza agentes para cotação de fretes e automação de etapas operacionais.</td>
+</tr>
+<tr>
+<td>Compras B2B</td>
+<td>Pactum</td>
+<td>Existe oferta comercial de negociação automatizada com fornecedores, incluindo casos reportados pela própria empresa.</td>
+</tr>
+</tbody></table></div>
+<p>Fontes: <sup class="cite"><a href="#ref-11">[11–15]</a></sup>. Esses casos não são homogêneos: há pilotos, padrões tecnológicos, produtos e relatos de implantação. Não constituem uma medição global da adoção.</p>
+</section>
+<section id="modelo" class="chapter "><h2>Modelo conceitual: duas populações de agentes</h2><div class="model" aria-label="Modelo conceitual de interoperabilidade"><div class="modelbox"><b>Cliente</b><span>Objetivos · preferências · autorizações</span></div><div class="connector"></div><div class="modelbox featured"><b>Agente generalista</b><span>Pesquisa, comparação, coordenação e delegação</span></div><div class="connector"></div><div class="branch"><div>Agente de compras</div><div>Agente jurídico</div><div>Agente de logística</div></div><p class="source">Modelo conceitual adaptado de Rothschild et al. [1]. Os agentes especializados podem representar empresas diferentes.</p></div><p>O agente generalista atua como procurador operacional de uma pessoa ou organização, sob um mandato delimitado. O especialista representa a capacidade de um fornecedor, encapsulando processos, dados, regras e conhecimento de domínio.</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Tabela de dados"><table>
+<thead>
+<tr>
+<th>Generalista</th>
+<th>Especialista</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Conhece objetivos e preferências do cliente</td>
+<td>Conhece um domínio e suas restrições</td>
+</tr>
+<tr>
+<td>Coordena atividades em múltiplos serviços</td>
+<td>Executa ou prepara atividades específicas</td>
+</tr>
+<tr>
+<td>Compara alternativas</td>
+<td>Informa preço, termos, disponibilidade e capacidade</td>
+</tr>
+<tr>
+<td>Encaminha decisões ao cliente</td>
+<td>Aplica controles de autorização e validação</td>
+</tr>
+<tr>
+<td>Mantém contexto entre serviços</td>
+<td>Mantém registros oficiais das operações realizadas</td>
+</tr>
+</tbody></table></div>
+<p>O agente pessoal poderá consumir um serviço por três caminhos coexistentes:</p>
+<ol>
+<li>Utilizar a interface web existente, como uma pessoa faria.</li>
+<li>Consultar dados e acionar ferramentas via API ou MCP.</li>
+<li>Delegar uma tarefa a um agente especialista por uma interface de comunicação entre agentes.</li>
+</ol>
+<p>MCP facilita acesso a ferramentas e dados; A2A trata da comunicação entre agentes independentes; UCP é voltado à interoperabilidade comercial. São camadas complementares em determinados projetos, não protocolos substitutos universais. A disponibilidade em Muse, Dot ou outros consumidores depende de compatibilidade, permissões, revisão e regras específicas.</p>
+<p>A diferença estratégica está na unidade de valor. Em vez de obrigar o cliente a conhecer o funcionamento da aplicação, o fornecedor pode entregar uma capacidade bem delimitada e uma resposta confiável.</p>
+</section>
+<section id="hipoteses" class="chapter "><h2>Sete hipóteses para 2027</h2><h3>H1 — Delegação antes de autonomia</h3>
+<p>A primeira mudança ampla deverá ser o aumento da pesquisa, da comparação e da preparação de operações por agentes. Decisões irreversíveis, complexas ou reguladas continuarão demandando supervisão humana. Espera-se mais autonomia em tarefas delimitadas, repetitivas e reversíveis.</p>
+<p>Indicador: proporção de tarefas preparadas integralmente por agentes, distinguindo preparação, autorização e execução.</p>
+<h3>H2 — O canal comercial começa a se deslocar</h3>
+<p>O consumidor poderá iniciar a jornada no seu agente em vez de abrir diretamente o website do fornecedor. A seleção pode ocorrer no agente e a contratação em outra interface. Esse comportamento ameaça primeiro o valor da descoberta, não necessariamente o da loja, da marca ou da infraestrutura de entrega.</p>
+<p>Indicador: consultas qualificadas originadas de agentes, volume de conversão e custo de aquisição por canal, com atribuição e consentimento apropriados.</p>
+<h3>H3 — A informação estruturada ganha valor</h3>
+<p>Descrição de produtos em linguagem clara, preço total, disponibilidade, área atendida, documentação, parâmetros técnicos e políticas de cancelamento passam a ser atributos de competitividade legíveis por máquinas. Empresas com dados inconsistentes poderão ser excluídas de comparações ou receber pedidos impossíveis de cumprir.</p>
+<p>Indicador: precisão de respostas comerciais, divergência de preços, consultas concluídas sem intervenção e solicitações recusadas por falta de dados.</p>
+<h3>H4 — Parte do software será desintermediada</h3>
+<p>O custo de criar ferramentas específicas tende a pressionar aplicações cuja função seja facilmente reproduzida ou cuja interface seja sua principal vantagem. Porém, software que concentra dados autorizados, integrações confiáveis, garantias, propriedade intelectual e processos críticos pode manter valor. Comprar também transfere parte do custo de manutenção; produzir internamente o código não elimina essa despesa.</p>
+<p>Indicador: número de licenças evitadas ou substituídas, custo total de propriedade, incidência de retrabalho e dependência de manutenção.</p>
+<h3>H5 — Novos fornecedores e modelos econômicos aparecem</h3>
+<p>Menores custos de coordenação podem favorecer serviços especializados, comercializados por consulta, tarefa, assinatura, execução ou resultado. Nem toda plataforma permite vender serviços dentro de sua interface; as regras de distribuição e monetização em 2026 diferem entre ecossistemas <sup class="cite"><a href="#ref-16">[16]</a></sup>. O mecanismo econômico é plausível, mas os novos modelos precisam demonstrar margem e qualidade em produção.</p>
+<p>Indicador: receita por serviço consumido programaticamente, margem por tarefa, custo de supervisão e taxa de conclusão.</p>
+<h3>H6 — A concentração de poder será uma questão central</h3>
+<p>Operadores de agentes capazes de influenciar a seleção de fornecedores poderão se tornar intermediários relevantes. Uma arquitetura aberta e auditável favoreceria a concorrência, mas ecossistemas fechados, acordos preferenciais e custos de troca podem consolidar novas dependências.</p>
+<p>Indicador: concentração de acesso por plataforma, portabilidade do contexto, possibilidade de selecionar alternativas e transparência das recomendações.</p>
+<h3>H7 — A vantagem competitiva migra para ativos difíceis de reproduzir</h3>
+<p>Se a IA reduzir o custo de fabricação do software e a reprodução de funcionalidades, parte da proteção competitiva poderá migrar para dados exclusivos, conhecimento de domínio, processos, relações e capacidade de execução. O efeito depende da natureza do negócio: nem toda interface é trivial, e nem todo conjunto de dados é raro.</p>
+<p>Indicador: tempo e custo para um concorrente reproduzir não apenas a aplicação, mas a qualidade, margem e confiabilidade do serviço.</p>
+</section>
+<section id="setores" class="chapter "><h2>Impacto setorial: o serviço em vez da interface</h2><div class="tablewrap" tabindex="0" role="region" aria-label="Tabela de dados"><table>
+<thead>
+<tr>
+<th>Setor</th>
+<th>Primeira delegação plausível em 2027</th>
+<th>Ativo durável do fornecedor</th>
+<th>Limite importante</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Varejo</td>
+<td>Comparação e preparação de pedidos</td>
+<td>Estoque, preço, logística e pós-venda</td>
+<td>Informação atualizada e aprovação de pagamento</td>
+</tr>
+<tr>
+<td>Serviços locais</td>
+<td>Solicitar orçamentos e agendar</td>
+<td>Disponibilidade, reputação e execução presencial</td>
+<td>Confirmação, qualidade e exceções</td>
+</tr>
+<tr>
+<td>Turismo</td>
+<td>Organizar itinerário e comparar reservas</td>
+<td>Inventário, acordos comerciais e resolução de problemas</td>
+<td>Remarcação, cancelamento e autorização</td>
+</tr>
+<tr>
+<td>Indústria</td>
+<td>Selecionar peças e solicitar cotações</td>
+<td>Conhecimento técnico e capacidade produtiva</td>
+<td>Compatibilidade e validação técnica</td>
+</tr>
+<tr>
+<td>Logística</td>
+<td>Comparar prazos e solicitar fretes</td>
+<td>Rede de transporte e confiabilidade</td>
+<td>Capacidade real e responsabilidade</td>
+</tr>
+<tr>
+<td>Jurídico e contábil</td>
+<td>Preparar pesquisa e documentos</td>
+<td>Conhecimento de domínio, evidências e responsabilidade profissional</td>
+<td>Revisão por profissional habilitado</td>
+</tr>
+<tr>
+<td>Saúde</td>
+<td>Coordenação administrativa e agendamento</td>
+<td>Equipe clínica, cuidado e infraestrutura</td>
+<td>Privacidade, decisão clínica e supervisão</td>
+</tr>
+<tr>
+<td>Educação</td>
+<td>Orientação, material e prática personalizada</td>
+<td>Currículo, orientação humana e avaliação</td>
+<td>Qualidade pedagógica e contexto</td>
+</tr>
+<tr>
+<td>Financeiro e seguros</td>
+<td>Consulta, comparação e simulações</td>
+<td>Capital, dados, precificação de risco e operação regulada</td>
+<td>Mandatos, regulação e políticas de plataforma</td>
+</tr>
+<tr>
+<td>Tecnologia</td>
+<td>Orquestrar ferramentas e construir aplicações</td>
+<td>Sistemas de registro, segurança, confiabilidade e conhecimento</td>
+<td>Manutenção e custo total de propriedade</td>
+</tr>
+</tbody></table></div>
+<p>As linhas representam hipóteses setoriais, não previsões verificadas.</p>
+<h3>6.1. Um dia possível em 2027</h3>
+<p>Um empresário pede ao seu agente que organize a semana: acompanhe entregas atrasadas, identifique materiais que precisam de reposição, prepare cotações e marque um atendimento técnico. O agente consulta os fornecedores, compara opções e retorna com um resumo das decisões que exigem autorização.</p>
+<p>Nesse cenário, o empresário não precisaria operar pessoalmente cada interface. As empresas envolvidas, por sua vez, não precisariam construir o agente generalista: precisariam tornar suas próprias capacidades compreensíveis e utilizáveis.</p>
+<p>O exemplo é ilustrativo; não assegura que todos esses serviços estejam integrados ou disponíveis em uma plataforma específica.</p>
+</section>
+<section id="clone" class="chapter "><h2>O que protege uma empresa contra o clone?</h2><div class="moat"><div><small>EXPOSTO</small><b>Interface e funcionalidades</b><span>Visíveis, mais suscetíveis à reprodução</span></div><div><small>PROTEGIDO</small><b>Capacidade empresarial</b><span>Dados · conhecimento · processos · execução</span></div></div><p>Um concorrente pode copiar uma interface, reconstruir um fluxo e fabricar um aplicativo equivalente sem reproduzir necessariamente a capacidade de entregar o serviço. A pergunta é de estratégia empresarial, não somente de engenharia.</p>
+<h3>7.1. Dois fundamentos clássicos</h3>
+<p>Jay Barney, em <em>Firm Resources and Sustained Competitive Advantage</em> (1991), vincula a vantagem duradoura a recursos que geram valor, são raros, difíceis de imitar e difíceis de substituir <sup class="cite"><a href="#ref-19">[19]</a></sup>. Essa perspectiva ajuda a distinguir funcionalidades facilmente replicáveis de capacidades empresariais acumuladas.</p>
+<p>David Teece, em <em>Profiting from Technological Innovation</em> (1986), examina por que os benefícios da inovação podem migrar para gestores de ativos complementares quando a invenção é facilmente imitada.</p>
+<blockquote>
+<p>“The profits from innovation may accrue to the owners of certain complementary assets.”</p>
+</blockquote>
+<p><em>Os lucros da inovação podem beneficiar os proprietários de determinados ativos complementares.</em> <sup class="cite"><a href="#ref-20">[20]</a></sup></p>
+<h3>7.2. O teste do clone</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Tabela de dados"><table>
+<thead>
+<tr>
+<th>Serviço</th>
+<th>O que pode ser copiado</th>
+<th>O que ainda precisa ser construído</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Restaurante</td>
+<td>Aplicativo de pedidos</td>
+<td>Cozinha, equipe, fornecedores, padronização e entrega</td>
+</tr>
+<tr>
+<td>Indústria</td>
+<td>Catálogo técnico e configurador</td>
+<td>Engenharia, capacidade de produção e controle de qualidade</td>
+</tr>
+<tr>
+<td>Transportadora</td>
+<td>Portal de fretes</td>
+<td>Rede logística, frota, parceiros e cumprimento de prazos</td>
+</tr>
+<tr>
+<td>Contabilidade e consultoria</td>
+<td>Modelos de documentos e relatórios</td>
+<td>Conhecimento acumulado, julgamento, relacionamento e responsabilidade</td>
+</tr>
+<tr>
+<td>Educação</td>
+<td>Interface de aulas</td>
+<td>Currículo, orientação, avaliações e experiência pedagógica</td>
+</tr>
+<tr>
+<td>Financeiro</td>
+<td>Interface de análise</td>
+<td>Capital, risco, operação, conformidade e confiança</td>
+</tr>
+<tr>
+<td>Software empresarial</td>
+<td>Funcionalidades públicas</td>
+<td>Dados autorizados, integrações, confiabilidade e experiência de operação</td>
+</tr>
+</tbody></table></div>
+<p>Essas são comparações ilustrativas. A dificuldade de imitação varia de empresa para empresa.</p>
+<h3>7.3. Oito possíveis barreiras</h3>
+<ul>
+<li><strong>Dados proprietários:</strong> informações legítimas, contextualizadas, úteis e continuamente enriquecidas.</li>
+<li><strong>Conhecimento de domínio:</strong> experiência na tomada de decisões, inclusive diante de exceções.</li>
+<li><strong>Processos operacionais:</strong> aprendizado acumulado, capacidade de corrigir falhas e manter consistência.</li>
+<li><strong>Capacidade de execução:</strong> pessoas, recursos financeiros, equipamentos e infraestrutura.</li>
+<li><strong>Relacionamentos e redes:</strong> clientes, fornecedores e parceiros que participam do serviço.</li>
+<li><strong>Confiança e responsabilidade:</strong> qualidade verificável, reputação, suporte e tratamento de problemas.</li>
+<li><strong>Eficiência econômica:</strong> custo, velocidade ou qualidade difíceis de reproduzir simultaneamente.</li>
+<li><strong>Evolução contínua:</strong> aprender e melhorar antes que a reprodução estática de uma funcionalidade perca relevância.</li>
+</ul>
+<p>A classificação é qualitativa, não constitui uma mensuração do valor patrimonial de empresas nem garante proteção. Dados e segredos de negócio requerem controles reais de acesso; a WIPO lembra que segredo comercial não protege contra toda forma de obtenção independente ou engenharia reversa, e o alcance da proteção varia conforme a jurisdição <sup class="cite"><a href="#ref-21">[21]</a></sup>.</p>
+<h3>7.4. Abrir o serviço, proteger a capacidade</h3>
+<p>A empresa pode expor uma interface de consulta e execução — API, MCP ou um agente especialista — sem publicar todos os mecanismos internos pelos quais toma decisões. Autorização, limites de uso, rastreabilidade, avaliação de resultados e proteção da informação devem existir no serviço, e não apenas nas instruções do agente.</p>
+<p>Isso não torna um negócio incopiável. Respostas podem ser observadas, e soluções alternativas podem ser desenvolvidas. A estratégia mais robusta é criar valor que dependa de recursos difíceis de adquirir ou reproduzir, sem recorrer a obstáculos artificiais à liberdade de escolha do cliente.</p>
+<p><strong>Teste estratégico:</strong> se um concorrente reconstruir todas as funcionalidades públicas da sua aplicação em poucos dias, o que ainda não conseguirá entregar?</p>
+</section>
+<section id="brasil" class="chapter "><h2>A particularidade brasileira</h2><div class="statgrid"><div><strong>17%</strong><span>Empresas investigadas utilizavam IA em 2025</span></div><div><strong>15%</strong><span>Pequenas empresas de 10–49 pessoas ocupadas</span></div><div><strong>79%</strong><span>Empresas que vendiam online utilizaram WhatsApp ou Telegram</span></div></div><p class="source">TIC Empresas 2025, publicada em 2026. IA em geral, não adoção de agentes. <a href="#ref-17">[17]</a> <a href="#ref-18">[18]</a></p><p>A TIC Empresas 2025, publicada em 2026 pelo Cetic.br/NIC.br, apontou utilização de IA por 17% das empresas investigadas, ante 13% em 2024. Entre pequenas empresas de 10 a 49 pessoas ocupadas, a proporção passou de 10% para 15%; entre grandes empresas, de 38% para 50% <sup class="cite"><a href="#ref-17">[17]</a></sup>. Trata-se de IA em geral, não de adoção de agentes.</p>
+<p>Entre empresas que venderam pela internet, 79% utilizaram WhatsApp ou Telegram <sup class="cite"><a href="#ref-18">[18]</a></sup>. Isso indica uma particularidade da digitalização brasileira: o relacionamento conversacional já tem relevância comercial.</p>
+<p>Por isso, o cenário brasileiro para 2027 pode ser de continuidade e sobreposição. WhatsApp, telefone, website e agentes coexistirão. Um cliente poderá enviar uma mensagem diretamente ou delegá-la ao seu agente. A empresa poderá tornar seus catálogos acessíveis e seus pedidos rastreáveis sem abandonar o canal tradicional.</p>
+<p>O desafio para muitos pequenos negócios não será desenvolver um agente sofisticado, mas organizar processos e dados básicos, responder a solicitações e garantir capacidade de entrega.</p>
+</section>
+<section id="cenarios" class="chapter "><h2>Três cenários para 2027</h2><div class="tablewrap" tabindex="0" role="region" aria-label="Tabela de dados"><table>
+<thead>
+<tr>
+<th>Cenário</th>
+<th>Condições</th>
+<th>Consequência para empresas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Transição gradual (cenário-base)</td>
+<td>Conectores avançam, mas adoção, segurança e confiabilidade permanecem desiguais</td>
+<td>Interfaces tradicionais coexistem com agentes; consulta, preparação e atendimento delimitado avançam</td>
+</tr>
+<tr>
+<td>Aceleração interoperável</td>
+<td>Agentes pessoais difundem-se rapidamente, com conectores úteis e padrões compatíveis</td>
+<td>Mais demanda chega por agentes; empresas com dados e execução confiáveis conseguem experimentar novos canais</td>
+</tr>
+<tr>
+<td>Reintermediação concentrada</td>
+<td>Poucos ecossistemas concentram usuários; custos, políticas e restrições limitam integrações</td>
+<td>Dependência aumenta e empresas precisam preservar canais próprios e alternativas de distribuição</td>
+</tr>
+</tbody></table></div>
+<p>Os cenários não possuem probabilidades atribuídas. São instrumentos de análise, não projeções estatísticas. Um mesmo setor pode experimentar mais de um cenário simultaneamente.</p>
+</section>
+<section id="indicadores" class="chapter "><h2>O que observar durante 2027</h2><ul>
+<li>Frequência de delegação real de tarefas comerciais, além da instalação de assistentes.</li>
+<li>Quantidade e diversidade de fornecedores efetivamente acessíveis por conectores.</li>
+<li>Origem de solicitações e conversões, distinguindo pesquisa assistida de transações concluídas.</li>
+<li>Custo por operação bem-sucedida, incluindo supervisão humana, correção de falhas e manutenção.</li>
+<li>Capacidade de auditoria, revogação de permissões e resolução de disputas.</li>
+<li>Relevância de políticas de plataforma e mudanças nas regras de acesso.</li>
+<li>Diferenças de adoção entre grandes empresas e pequenos negócios.</li>
+</ul>
+<p>Se a adoção permanecer restrita a demonstrações, os agentes não entregarem tarefas de forma confiável, ou a parcela de contatos originada por agentes for irrelevante, a hipótese de 2027 como início de mudança comercial deverá ser revista.</p>
+</section>
+<section id="empresarios" class="chapter "><h2>Implicações para empresários</h2><p>A recomendação não é abandonar o aplicativo, contratar uma equipe de IA ou construir o próximo assistente pessoal. É separar o valor da empresa da interface utilizada para entregá-lo.</p>
+<p>Um roteiro proporcional ao porte do negócio pode incluir:</p>
+<ol>
+<li>Identificar serviços e ativos que realmente geram valor.</li>
+<li>Estruturar dados de oferta, políticas, disponibilidade e atendimento.</li>
+<li>Selecionar uma tarefa comercial ou operacional de baixo risco.</li>
+<li>Preparar integração com agentes usando interfaces apropriadas, quando houver retorno demonstrável.</li>
+<li>Medir qualidade, conversão, custo completo e incidentes.</li>
+<li>Preservar canais diretos e capacidade de trocar fornecedores tecnológicos.</li>
+</ol>
+<p>As autorizações precisam distinguir leitura, preparação e execução; tarefas com efeitos irreversíveis exigem controles específicos. A segurança deve ser incorporada à operação, não delegada integralmente ao modelo.</p>
+</section>
+<section id="conclusao" class="chapter "><h2>Conclusão</h2><p>Se 2026 mostrou que agentes podem utilizar computadores e ferramentas, 2027 poderá mostrar em que medida pessoas e empresas estão dispostas a delegar a esses agentes a operação de serviços digitais.</p>
+<p>A transformação não significa o fim do software. Significa uma possível redistribuição do valor econômico entre interfaces, informações, inteligência especializada, relacionamento e execução.</p>
+<p>A empresa que desenvolver um assistente próprio não terá necessariamente vantagem sobre aquela que simplesmente tornar seu serviço acessível aos assistentes utilizados pelos clientes. Por outro lado, distribuir-se por agentes sem preservar autonomia comercial pode criar uma dependência nova.</p>
+<p>A questão para o empresário é: <strong>se o cliente delegar parte da relação comercial a um agente, minha empresa continuará sendo encontrada, compreendida, escolhida e capaz de entregar o que promete?</strong></p>
+</section>
+<section id="leituras" class="chapter "><h2>Leituras comentadas</h2><p>As referências abaixo foram selecionadas para aprofundar os três eixos do paper. O alcance das fontes é diferente: artigos acadêmicos, pesquisas, análises e documentos de fornecedores. <strong>As implicações para 2027 são nossas interpretações.</strong></p>
+<h3>Distribuição e relações comerciais</h3>
+<ul>
+<li><strong>Microsoft Research — The Agentic Economy <sup class="cite"><a href="#ref-1">[1]</a></sup>.</strong> Contrasta agentes generalistas, agentes isolados de um fornecedor e uma rede interoperável. Discute publicidade, descoberta, micropagamentos e a tensão entre redes abertas e plataformas fechadas. A tese é prospectiva: depende da cooperação entre sistemas.</li>
+<li><strong>NBER — The Coasean Singularity? <sup class="cite"><a href="#ref-2">[2]</a></sup>.</strong> Analisa a delegação comercial como redução de custos de pesquisa, comunicação e contratação. A eficiência líquida permanece uma questão empírica. A consulta realizada se concentrou no resumo público e na apresentação do capítulo.</li>
+<li><strong>OCDE — Competition and Agentic AI <sup class="cite"><a href="#ref-5">[5]</a></sup>.</strong> Avalia o poder de comparação do consumidor e o risco de novos intermediários controlarem a entrada de fornecedores. A interoperabilidade, os incentivos e a portabilidade de dados importam tanto quanto a capacidade do modelo.</li>
+<li><strong>Gartner — When Machines Become Customers <sup class="cite"><a href="#ref-6">[6]</a></sup>.</strong> Apresenta a figura do cliente não humano. A ideia inclui máquinas conectadas, não apenas LLMs. A síntese utiliza a apresentação pública do livro, não sua íntegra.</li>
+<li><strong>BDO — Selling to Bots <sup class="cite"><a href="#ref-22">[22]</a></sup>.</strong> Analisa a seleção de fornecedores por agentes B2B, a mudança do poder de negociação e a pressão sobre margens de intermediários. Propõe acompanhar cotações e pedidos iniciados por agentes, disputas e dependência de canais.</li>
+<li><strong>Morgan Stanley — How AI Agents Could Disrupt Consumer Industries <sup class="cite"><a href="#ref-23">[23]</a></sup>.</strong> Estima um universo de cerca de US$ 30 trilhões de despesas de consumo potencialmente digitalizáveis por ofertas agênticas. Não é faturamento previsto de agentes em 2027. O estudo diferencia descoberta, conversão e entrega; confiança e logística continuam relevantes.</li>
+</ul>
+<h3>Interoperabilidade e tecnologia</h3>
+<ul>
+<li><strong>Stripe / a16z — Stripe &amp; the APIs of the Future <sup class="cite"><a href="#ref-4">[4]</a></sup>.</strong> Discute agentes consumidores e agentes que contratam infraestrutura para cumprir tarefas. A posição da Stripe é tornar serviços programaticamente acessíveis, com pagamentos e cobrança por uso. É uma leitura de investidores sobre uma empresa.</li>
+<li><strong>Meta — Muse Connector Guidelines <sup class="cite"><a href="#ref-10">[10]</a></sup>.</strong> A possibilidade de distribuir conectores com API ou MCP é concreta. A Meta exige que o conector entregue valor além da navegação web, complete tarefas e respeite autorizações. Aprovação e destaque não são garantidos.</li>
+<li><strong>OpenAI — Bringing dots to more people in ChatGPT <sup class="cite"><a href="#ref-9">[9]</a></sup>.</strong> Apresenta a expansão de assistentes persistentes com objetivos, ferramentas e acompanhamento de atividades. É descrição de produto e direção tecnológica, não uma avaliação independente de impacto.</li>
+<li><strong>Thomson Reuters — CoCounsel Legal MCP <sup class="cite"><a href="#ref-11">[11]</a></sup>.</strong> Um caso de inteligência especializada disponibilizada em um assistente de terceiros. A orquestração jurídica permanece no fornecedor. A integração é apresentada como experimental.</li>
+<li><strong>Google / Shopify — Universal Commerce Protocol <sup class="cite"><a href="#ref-12">[12]</a></sup>.</strong> Padrão voltado a permitir interações entre agentes, catálogos, comerciantes e pagamentos; a elegibilidade comercial depende do mercado e das regras de cada integração.</li>
+<li><strong>CommBank — Unlocking the agent-to-agent AI opportunity <sup class="cite"><a href="#ref-24">[24]</a></sup>.</strong> Discute rotinas interorganizacionais como compra, reserva e logística. Destaca que a delegação requer limites de escopo, supervisão e controles contra repetição de operações.</li>
+</ul>
+<h3>Adoção e vantagem competitiva</h3>
+<ul>
+<li><strong>Gartner — Agentic Arbitrage <sup class="cite"><a href="#ref-3">[3]</a></sup>.</strong> Estima gastos de software expostos à transformação até 2030 e discute a migração da venda de licenças para a entrega de resultados. A metodologia detalhada não consta no comunicado público.</li>
+<li><strong>McKinsey — The State of AI in 2026 <sup class="cite"><a href="#ref-7">[7]</a></sup>.</strong> Identifica avanço maior em organizações de grande porte e decisões de evitar compras de software pelo desenvolvimento interno. O estudo também aponta que ganhos individuais não se traduziram automaticamente em impacto financeiro empresarial.</li>
+<li><strong>Anthropic — Economic Index: Undercurrents <sup class="cite"><a href="#ref-8">[8]</a></sup>.</strong> Combina dados públicos, pesquisas e uso do Claude. Observa crescimento em tarefas administrativas agênticas, mas não estabelece causalidade macroeconômica ou adoção universal.</li>
+<li><strong>Barney — Firm Resources and Sustained Competitive Advantage <sup class="cite"><a href="#ref-19">[19]</a></sup>.</strong> Oferece a base para avaliar raridade, valor, imitabilidade e possibilidade de substituição de recursos. É teoria estratégica, não uma mensuração específica de IA.</li>
+<li><strong>Teece — Profiting from Technological Innovation <sup class="cite"><a href="#ref-20">[20]</a></sup>.</strong> Explica a importância dos ativos complementares na captura de valor de uma inovação tecnológica. Conecta-se à hipótese de que copiar software não é reproduzir um negócio.</li>
+<li><strong>Cetic.br — TIC Empresas 2025 <sup class="cite"><a href="#ref-17">[17–18]</a></sup>.</strong> Contextualiza a adoção desigual de IA no Brasil e o peso dos canais conversacionais. Os indicadores se referem à população investigada, não medem agentes especificamente.</li>
+</ul>
+</section>
+<section id="referencias" class="chapter"><h2>Referências</h2><p class="sectionintro">Fontes consultadas em 18/12/2026. A documentação técnica está sujeita a mudanças.</p><ol class="references"><li id="ref-1"><span class="refnumber">1</span><div>ROTHSCHILD, David M. et al. <em>The Agentic Economy</em>. Microsoft Research, maio 2025. Preprint arXiv:2505.15799. <a href="https://arxiv.org/abs/2505.15799">https://arxiv.org/abs/2505.15799</a></div></li><li id="ref-2"><span class="refnumber">2</span><div>SHAHIDI, Peyman et al. <em>The Coasean Singularity? Demand, Supply, and Market Design with AI Agents</em>. NBER Working Paper 34468, nov. 2025. DOI: 10.3386/w34468. <a href="https://www.nber.org/papers/w34468">https://www.nber.org/papers/w34468</a>. Versão em livro, set. 2026: <a href="https://www.nber.org/books-and-chapters/economics-transformative-ai/coasean-singularity-demand-supply-and-market-design-ai-agents">https://www.nber.org/books-and-chapters/economics-transformative-ai/coasean-singularity-demand-supply-and-market-design-ai-agents</a></div></li><li id="ref-3"><span class="refnumber">3</span><div>GARTNER. <em>Gartner Says $234 Billion in Enterprise Application Software Spend Is at Risk from Agentic AI</em>. 1 jul. 2026. <a href="https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence">https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence</a></div></li><li id="ref-4"><span class="refnumber">4</span><div>IMMERMAN, Alex; MCGUINESS, Michael. <em>Stripe &amp; the APIs of the Future</em>. Andreessen Horowitz, 17 dez. 2026. <a href="https://a16z.com/stripe-the-apis-of-the-future/">https://a16z.com/stripe-the-apis-of-the-future/</a></div></li><li id="ref-5"><span class="refnumber">5</span><div>OECD. <em>Competition and agentic AI</em>. OECD Roundtables on Competition Policy Papers, n. 339, 12 nov. 2026. DOI: 10.1787/d1a3ee15-en. <a href="https://doi.org/10.1787/d1a3ee15-en">https://doi.org/10.1787/d1a3ee15-en</a></div></li><li id="ref-6"><span class="refnumber">6</span><div>SCHEIBENREIF, Don; RASKINO, Mark. <em>When Machines Become Customers</em>. Gartner, 2023. <a href="https://www.gartner.com/en/publications/when-machines-become-customers">https://www.gartner.com/en/publications/when-machines-become-customers</a></div></li><li id="ref-7"><span class="refnumber">7</span><div>TINKOFF, Dan; VAN DER VEKEN, Lieven; CHUI, Michael; BALAKRISHNAN, Tara. <em>The state of AI in 2026: On the road to ROI</em>. McKinsey, 25 ago. 2026. <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai</a></div></li><li id="ref-8"><span class="refnumber">8</span><div>ANTHROPIC. <em>Anthropic Economic Index report: Undercurrents</em>. Dez. 2026. <a href="https://www.anthropic.com/research/economic-index-december-2026-report">https://www.anthropic.com/research/economic-index-december-2026-report</a></div></li><li id="ref-9"><span class="refnumber">9</span><div>OPENAI. <em>Introducing dots</em>, 29 set. 2026. <a href="https://openai.com/index/introducing-dots/">https://openai.com/index/introducing-dots/</a>; <em>Bringing dots to more people in ChatGPT</em>, 2 dez. 2026. <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/</a></div></li><li id="ref-10"><span class="refnumber">10</span><div>META. <em>Muse Connector Platform</em> e <em>Connector Guidelines</em>. <a href="https://platform.muse.ai/">https://platform.muse.ai/</a> e <a href="https://platform.muse.ai/docs">https://platform.muse.ai/docs</a></div></li><li id="ref-11"><span class="refnumber">11</span><div>THOMSON REUTERS. <em>CoCounsel Legal MCP connector</em>. <a href="https://www.thomsonreuters.com/en-us/help/cocounsel/legal/integrations/connectors/cocounsel-legal-mcp-connector">https://www.thomsonreuters.com/en-us/help/cocounsel/legal/integrations/connectors/cocounsel-legal-mcp-connector</a></div></li><li id="ref-12"><span class="refnumber">12</span><div>HANDA, Amit; GUPTA, Ashish. <em>Under the Hood: Universal Commerce Protocol (UCP)</em>. Google Developers Blog, 11 jan. 2026. <a href="https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/">https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/</a></div></li><li id="ref-13"><span class="refnumber">13</span><div>SABRE. <em>Sabre and BizTrip AI Announce Strategic Partnership to Deliver Agentic AI Solutions for Global Corporate Travel Market</em>. 2026. <a href="https://investors.sabre.com/news-releases/news-release-details/sabre-and-biztrip-ai-announce-strategic-partnership-deliver">https://investors.sabre.com/news-releases/news-release-details/sabre-and-biztrip-ai-announce-strategic-partnership-deliver</a></div></li><li id="ref-14"><span class="refnumber">14</span><div>MICROSOFT. <em>Supply Chain 2.0: How Microsoft is powering simulations, AI agents, and physical AI</em>. 24 mar. 2026. <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/mobility/2026/03/24/supply-chain-2-0-how-microsoft-is-powering-simulations-ai-agents-and-physical-ai/">https://www.microsoft.com/en-us/microsoft-cloud/blog/mobility/2026/03/24/supply-chain-2-0-how-microsoft-is-powering-simulations-ai-agents-and-physical-ai/</a></div></li><li id="ref-15"><span class="refnumber">15</span><div>PACTUM. <em>Pactum secures $54 million in Series C funding to scale Agentic AI in Procurement</em>. <a href="https://pactum.com/blog/news-pactum-secures-54-million-in-series-c-funding-to-scale-agentic-ai-in-procurement">https://pactum.com/blog/news-pactum-secures-54-million-in-series-c-funding-to-scale-agentic-ai-in-procurement</a></div></li><li id="ref-16"><span class="refnumber">16</span><div>OPENAI. <em>Plugin guidelines</em>. <a href="https://developers.openai.com/plugins/plugin-guidelines">https://developers.openai.com/plugins/plugin-guidelines</a>; A2A PROJECT. <em>Agent2Agent Protocol</em>. <a href="https://a2a-protocol.org/">https://a2a-protocol.org/</a></div></li><li id="ref-17"><span class="refnumber">17</span><div>CETIC.BR/NIC.BR. <em>Uso de Inteligência Artificial por empresas brasileiras avança e atinge 17%, aponta pesquisa do Cetic.br</em>. Jun. 2026. <a href="https://www.cetic.br/pt/noticia/uso-de-inteligencia-artificial-por-empresas-brasileiras-avanca-e-atinge-17-aponta-pesquisa-do-cetic-br/">https://www.cetic.br/pt/noticia/uso-de-inteligencia-artificial-por-empresas-brasileiras-avanca-e-atinge-17-aponta-pesquisa-do-cetic-br/</a></div></li><li id="ref-18"><span class="refnumber">18</span><div>CETIC.BR/NIC.BR. <em>TIC Empresas 2025: Resumo Executivo</em>. 2026. <a href="https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf">https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf</a></div></li><li id="ref-19"><span class="refnumber">19</span><div>BARNEY, Jay. <em>Firm Resources and Sustained Competitive Advantage</em>. Journal of Management, v. 17, n. 1, p. 99–120, 1991. DOI: 10.1177/014920639101700108. <a href="https://doi.org/10.1177/014920639101700108">https://doi.org/10.1177/014920639101700108</a></div></li><li id="ref-20"><span class="refnumber">20</span><div>TEECE, David J. <em>Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy</em>. Research Policy, v. 15, n. 6, 1986. DOI: 10.1016/0048-7333(86)90027-2. <a href="https://doi.org/10.1016/0048-7333(86)90027-2">https://doi.org/10.1016/0048-7333(86)90027-2</a></div></li><li id="ref-21"><span class="refnumber">21</span><div>WIPO. <em>How to Protect Trade Secrets?</em> <a href="https://www.wipo.int/en/web/trade-secrets/protection">https://www.wipo.int/en/web/trade-secrets/protection</a></div></li><li id="ref-22"><span class="refnumber">22</span><div>BDO. <em>Selling to Bots: How B2B Companies Can Compete When AI Agents Sit Between Sellers and Buyers</em>. 4 out. 2026. <a href="https://www.bdo.com/insights/advisory/selling-to-bots-how-b2b-companies-can-compete-when-ai-agents-sit-between-sellers-and-buyers">https://www.bdo.com/insights/advisory/selling-to-bots-how-b2b-companies-can-compete-when-ai-agents-sit-between-sellers-and-buyers</a></div></li><li id="ref-23"><span class="refnumber">23</span><div>MORGAN STANLEY. <em>How AI Agents Could Disrupt Consumer Industries</em>. 9 nov. 2026. <a href="https://www.morganstanley.com/insights/articles/agentic-commerce-ai-agents-30-trillion-consumer-spending">https://www.morganstanley.com/insights/articles/agentic-commerce-ai-agents-30-trillion-consumer-spending</a></div></li><li id="ref-24"><span class="refnumber">24</span><div>COMMBANK. <em>Unlocking the agent-to-agent AI opportunity</em>. <a href="https://www.commbank.com.au/business/brighter-perspectives/unlocking-the-agent-to-agent-ai-opportunity.html">https://www.commbank.com.au/business/brighter-perspectives/unlocking-the-agent-to-agent-ai-opportunity.html</a></div></li></ol></section></main></div>
+<footer class="footer"><span>Working paper · Versão de discussão · 18/12/2026</span><a href="#top">Voltar ao início ↑</a></footer>
+<script>
+(()=>{const links=[...document.querySelectorAll('.sidebar nav a')],sections=[...document.querySelectorAll('main .chapter')],progress=document.querySelector('.progress'),details=document.querySelector('.sidebar details'),media=matchMedia('(max-width: 720px)');if(media.matches)details.open=false;let pending=false;function update(){const total=document.documentElement.scrollHeight-innerHeight;progress.style.width=(total>0?Math.min(100,scrollY/total*100):0)+'%';let selected=sections[0];for(const s of sections){if(s.getBoundingClientRect().top<=Math.min(innerHeight*.24,180))selected=s;else break}for(const a of links){const active=a.hash==='#'+selected.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}pending=false}addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);links.forEach(a=>a.addEventListener('click',()=>{if(media.matches)details.open=false}));update()})();
+</script>
+</body>
+</html>

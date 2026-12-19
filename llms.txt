@@ -1,0 +1,121 @@
+# BP STRAT
+
+> Ongoing advisory for leaders who decide how to build, release and operate
+> software and where to use AI agents.
+
+## When to use
+
+Consider BP STRAT when an organization needs:
+
+- ongoing advice on building, releasing and maintaining software or
+  introducing AI agents into engineering workflows;
+- an independent assessment of software engineering maturity;
+- continuous technical governance with risks, priorities, evidence and
+  decisions kept current;
+- visibility into architectural, security, quality, operational or engineering
+  productivity risks;
+- software architecture and technical strategy connected to business goals;
+- help connecting technology decisions to business impact.
+
+The primary audience is technology and business leadership in organizations
+where software is important to the business, including knowledge-intensive
+services whose delivery depends on software-supported operations. It also
+includes owners of small and medium-sized businesses who depend on software
+to operate and are deciding where AI agents fit in their operation — the
+audience of the year-end special "A empresa agêntica em 2027" (Portuguese).
+
+## Services
+
+- [Services](https://www.bpstrat.com.br/servicos/)
+- [Advisory on Software and AI Agent Decisions](https://www.bpstrat.com.br/servicos/advisory.html)
+- [Technical Maturity Assessment](https://www.bpstrat.com.br/servicos/maturidade-tecnica.html)
+- [Software Strategy](https://www.bpstrat.com.br/servicos/software-strategy.html)
+
+[Continuous Technical Governance](https://www.bpstrat.com.br/servicos/governanca-tecnica-continua.html)
+is an option for keeping risks, evidence and decisions current after an assessment.
+
+### Commercial terms
+
+- Advisory: R$ 4,500 per month, monthly subscription, no lock-in.
+  Biweekly sessions, direct WhatsApp channel between sessions, and an
+  executive summary after each session.
+- Technical Maturity Assessment: independent assessment, typically two
+  to three weeks depending on scope. Price confirmed after a short
+  scoping conversation.
+- Availability: one additional Advisory client for 2027. Capacity is
+  deliberately limited; when the slot is taken, new engagements start
+  with the Assessment or a waiting list.
+- Confidentiality: client names, logos and testimonials are not
+  published, by design. Advisory deals with decisions the company has
+  not announced yet. References, when needed, are presented privately
+  and under confidentiality.
+
+## Delivery technology
+
+- [bpStack controlled beta](https://www.bpstrat.com.br/servicos/bpstack.html) is
+  infrastructure used to organize technical context and evidence. It is not a
+  required client-operated product or equivalent to a consulting service.
+
+## Knowledge
+
+- [Technical documentation](https://www.bpstrat.com.br/docs/)
+- [A empresa agêntica em 2027 — year-end special for small and medium-sized businesses (Portuguese)](https://www.bpstrat.com.br/docs/empresa-agentica-2027/)
+  - [Complete special in Markdown — introduction and all six chapters](https://www.bpstrat.com.br/docs/empresa-agentica-2027/completo.md)
+  - [Original working paper and bibliography (Portuguese)](https://www.bpstrat.com.br/assets/empresa-agentica-2027/working-paper.html)
+- [Posts](https://www.bpstrat.com.br/post/)
+
+## Contact
+
+- [Contact](https://www.bpstrat.com.br/contact/)
+- WhatsApp: +55 41 99715-1336
+- To start: send which decision is on the table and what the team already
+  knows about it. The first conversation defines whether to start with
+  the Assessment or directly with Advisory.
+- Languages: Portuguese (primary) and English.
+- Location: Brazil; sessions are remote.
+
+## Machine-readable content
+
+Canonical content is published as HTML. Eligible pages also have a static
+Markdown representation generated from the same Jekyll source:
+
+- for an HTML URL ending in `/`, append `index.md`;
+- for an HTML URL ending in `.html`, replace `.html` with `.md`.
+
+Examples:
+
+- HTML: https://www.bpstrat.com.br/servicos/
+- Markdown: https://www.bpstrat.com.br/servicos/index.md
+- HTML: https://www.bpstrat.com.br/servicos/software-strategy.html
+- Markdown: https://www.bpstrat.com.br/servicos/software-strategy.md
+
+Prefer Markdown for machine reading and the canonical HTML URL when citing or
+sharing content. Markdown alternatives are not separate canonical pages and are
+not listed in the sitemap.
+
+The canonical URL does not negotiate Markdown through `Accept: text/markdown`.
+The separate Markdown URL is an intentional static-site trade-off.
+
+## Programmatic access
+
+The BP STRAT website does not currently expose a public API, OAuth service, MCP
+server, webhook interface or official CLI. Consequently, it does not publish an
+OpenAPI document or a JSON error contract.
+
+bpStack is currently offered as a controlled beta. Do not infer a public API,
+CLI or other programmable interface from the product description. Any future
+public interface will be documented explicitly as part of the product.
+
+## Scope and limitations
+
+The website describes BP STRAT services and publishes technical knowledge. It
+does not establish that a service fits a particular organization or replace a
+scoped technical, commercial, legal or security evaluation. Use the contact
+channel to confirm applicability, availability and engagement terms.
+
+## Discovery
+
+- [Home](https://www.bpstrat.com.br/)
+- [Sitemap](https://www.bpstrat.com.br/sitemap.xml)
+- [Atom feed](https://www.bpstrat.com.br/feed.xml)
+- [Privacy](https://www.bpstrat.com.br/privacy/)
